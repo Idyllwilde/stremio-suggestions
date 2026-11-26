@@ -1,0 +1,41 @@
+{
+ "id": "community.idyllwilde.personalized-suggestions",
+ "version": "1.0.20261127",
+ "name": "Personalized Suggestions",
+ "description": "Weekly film and series picks matched to Christopher's taste. Seen titles drop out automatically.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "ps-films-new",
+   "name": "Personalized Suggestions · Films – New"
+  },
+  {
+   "type": "movie",
+   "id": "ps-films-older",
+   "name": "Personalized Suggestions · Films – Older"
+  },
+  {
+   "type": "series",
+   "id": "ps-series-new",
+   "name": "Personalized Suggestions · Series – New"
+  },
+  {
+   "type": "series",
+   "id": "ps-series-older",
+   "name": "Personalized Suggestions · Series – Older"
+  }
+ ],
+ "behaviorHints": {
+  "configurable": false
+ }
+}
