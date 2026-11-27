@@ -159,6 +159,19 @@
    "imdbRating": "7.5"
   },
   {
+   "id": "tt4934214",
+   "type": "series",
+   "name": "Taskmaster",
+   "poster": "https://image.tmdb.org/t/p/w342/3dD3EdDy3Br06YU6j40ddVH7EVW.jpg",
+   "description": "IMDb 9.0\nNew: season 22. New series of a show you rated 4 stars.\nGreg Davies is the Taskmaster, and with the help of his ever-loyal assistant Alex Horne, they will set out to test the wiles, wit, wisdom and skills of five hyper-competitive comedians. Who will be cr",
+   "releaseInfo": "2015",
+   "genres": [
+    "Comedy",
+    "Game Show"
+   ],
+   "imdbRating": "9.0"
+  },
+  {
    "id": "tt27790101",
    "type": "series",
    "name": "Conan O'Brien Must Go",
@@ -170,6 +183,20 @@
     "Documentary"
    ],
    "imdbRating": "8.2"
+  },
+  {
+   "id": "tt27846061",
+   "type": "series",
+   "name": "Ludwig",
+   "poster": "https://image.tmdb.org/t/p/w342/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
+   "description": "IMDb 8.1 · Metacritic 80\nNew: season 2. New season of a show you rated 4 stars.\nJohn Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his broth",
+   "releaseInfo": "2024",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Crime"
+   ],
+   "imdbRating": "8.1"
   },
   {
    "id": "tt0472954",
