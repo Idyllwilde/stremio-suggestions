@@ -41,6 +41,19 @@
    "imdbRating": "6.9"
   },
   {
+   "id": "tt31438328",
+   "type": "series",
+   "name": "This City Is Ours",
+   "poster": "https://image.tmdb.org/t/p/w342/75BwofwAZbf6GlhP2m6NPpP3bW2.jpg",
+   "description": "IMDb 7.8 · Metacritic 74\nAfter trying to leave a world of crime, Michael is dragged back into the fold to answer questions. Back in Liverpool tensions continue to bubble amongst the remaining members of the gang, and a gangst",
+   "releaseInfo": "2025",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "imdbRating": "7.8"
+  },
+  {
    "id": "tt35926686",
    "type": "series",
    "name": "It Gets Worse",
@@ -94,6 +107,18 @@
    "imdbRating": "7.3"
   },
   {
+   "id": "tt33270224",
+   "type": "series",
+   "name": "Cupertino",
+   "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+   "description": "IMDb 7.9 · Metacritic 85\nA scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "7.9"
+  },
+  {
    "id": "tt37972251",
    "type": "series",
    "name": "WAR",
@@ -118,19 +143,6 @@
     "Drama"
    ],
    "imdbRating": "6.8"
-  },
-  {
-   "id": "tt0121955",
-   "type": "series",
-   "name": "South Park",
-   "poster": "https://image.tmdb.org/t/p/w342/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-   "description": "IMDb 8.7 · Metacritic 64\nNew: season 29. Linked to Bojack Horseman, It's Always Sunny In Philadelphia, which you rated highly.\nFollow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-   "releaseInfo": "1997",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "imdbRating": "8.7"
   },
   {
    "id": "tt6037988",
@@ -159,19 +171,6 @@
    "imdbRating": "7.5"
   },
   {
-   "id": "tt4934214",
-   "type": "series",
-   "name": "Taskmaster",
-   "poster": "https://image.tmdb.org/t/p/w342/3dD3EdDy3Br06YU6j40ddVH7EVW.jpg",
-   "description": "IMDb 9.0\nNew: season 22. New series of a show you rated 4 stars.\nGreg Davies is the Taskmaster, and with the help of his ever-loyal assistant Alex Horne, they will set out to test the wiles, wit, wisdom and skills of five hyper-competitive comedians. Who will be cr",
-   "releaseInfo": "2015",
-   "genres": [
-    "Comedy",
-    "Game Show"
-   ],
-   "imdbRating": "9.0"
-  },
-  {
    "id": "tt27790101",
    "type": "series",
    "name": "Conan O'Brien Must Go",
@@ -183,32 +182,6 @@
     "Documentary"
    ],
    "imdbRating": "8.2"
-  },
-  {
-   "id": "tt27846061",
-   "type": "series",
-   "name": "Ludwig",
-   "poster": "https://image.tmdb.org/t/p/w342/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
-   "description": "IMDb 8.1 · Metacritic 80\nNew: season 2. New season of a show you rated 4 stars.\nJohn Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his broth",
-   "releaseInfo": "2024",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Crime"
-   ],
-   "imdbRating": "8.1"
-  },
-  {
-   "id": "tt0472954",
-   "type": "series",
-   "name": "It's Always Sunny in Philadelphia",
-   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
-   "description": "IMDb 8.8 · Metacritic 72\nNew: season 18. Linked to Arrested Development, Bojack Horseman, Curb Your Enthusiasm, which you rated highly.\nFour egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them",
-   "releaseInfo": "2005",
-   "genres": [
-    "Comedy"
-   ],
-   "imdbRating": "8.8"
   },
   {
    "id": "tt18228732",
@@ -264,16 +237,18 @@
    "imdbRating": "8.1"
   },
   {
-   "id": "tt32767294",
+   "id": "tt27557289",
    "type": "series",
-   "name": "Half Man",
-   "poster": "https://image.tmdb.org/t/p/w342/fV1XBxZSl0nxiMIhDuorIbfW8kG.jpg",
-   "description": "IMDb 8.0 · Metacritic 68\nLinked to I Know This Much Is True, which you rated highly.\nWhen Niall's estranged 'brother' Ruben shows up at his wedding, it leads to an explosion of violence that catapults us back through their lives.",
+   "name": "The Boroughs",
+   "poster": "https://image.tmdb.org/t/p/w342/oKxBWbXmnWFO2Wh1QRTtshdfIRa.jpg",
+   "description": "IMDb 7.2 · Metacritic 71\nIn a seemingly perfect retirement community, a crew of unlikely heroes must stop an otherworldly threat from stealing the one thing they don't have: time.",
    "releaseInfo": "2026",
    "genres": [
-    "Drama"
+    "Mystery",
+    "Science Fiction",
+    "Adventure"
    ],
-   "imdbRating": "8.0"
+   "imdbRating": "7.2"
   },
   {
    "id": "tt14403178",
