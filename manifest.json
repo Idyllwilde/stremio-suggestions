@@ -17,22 +17,27 @@
   {
    "type": "movie",
    "id": "ps-films-new",
-   "name": "Personalized Suggestions · Films – New"
+   "name": "Personalized Suggestions - New Movies"
+  },
+  {
+   "type": "movie",
+   "id": "ps-films-soon",
+   "name": "Personalized Suggestions - Coming Soon Movies"
   },
   {
    "type": "movie",
    "id": "ps-films-older",
-   "name": "Personalized Suggestions · Films – Older"
+   "name": "Personalized Suggestions - Older Movies"
   },
   {
    "type": "series",
    "id": "ps-series-new",
-   "name": "Personalized Suggestions · Series – New"
+   "name": "Personalized Suggestions - New Series"
   },
   {
    "type": "series",
    "id": "ps-series-older",
-   "name": "Personalized Suggestions · Series – Older"
+   "name": "Personalized Suggestions - Older Series"
   }
  ],
  "behaviorHints": {

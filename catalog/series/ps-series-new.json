@@ -5,7 +5,7 @@
    "type": "series",
    "name": "DIG",
    "poster": "https://image.tmdb.org/t/p/w342/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-   "description": "IMDb 6.6 · Metacritic 64\nYou gave this a thumbs up in an earlier digest.\nFollow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspirac",
+   "description": "IMDb 6.6 · Metacritic 62\nYou gave this a thumbs up in an earlier digest.\nFollow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspirac",
    "releaseInfo": "2026",
    "genres": [
     "Comedy",
@@ -262,6 +262,85 @@
     "Thriller"
    ],
    "imdbRating": "8.1"
+  },
+  {
+   "id": "tt32767294",
+   "type": "series",
+   "name": "Half Man",
+   "poster": "https://image.tmdb.org/t/p/w342/fV1XBxZSl0nxiMIhDuorIbfW8kG.jpg",
+   "description": "IMDb 8.0 · Metacritic 68\nLinked to I Know This Much Is True, which you rated highly.\nWhen Niall's estranged 'brother' Ruben shows up at his wedding, it leads to an explosion of violence that catapults us back through their lives.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "8.0"
+  },
+  {
+   "id": "tt14403178",
+   "type": "series",
+   "name": "BEEF",
+   "poster": "https://image.tmdb.org/t/p/w342/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
+   "description": "IMDb 8.0 · Metacritic 82\nLinked to Arrested Development, Barry, Fleabag, which you rated highly.\nMinor conflicts spiral into consuming feuds between individuals, exposing pride, resentment, and hidden pain.",
+   "releaseInfo": "2023",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.0"
+  },
+  {
+   "id": "tt31137273",
+   "type": "series",
+   "name": "Margo's Got Money Troubles",
+   "poster": "https://image.tmdb.org/t/p/w342/fRR0Ho2c1nFJQiXWg4LNIgRPbg0.jpg",
+   "description": "IMDb 7.3 · Metacritic 79\nThe daughter of a former Hooter's waitress and an ex-pro wrestler, Margo is a recent college dropout and aspiring writer. Faced with a new baby, mounting pile of bills, and dwindling number of ways to",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "7.3"
+  },
+  {
+   "id": "tt32252887",
+   "type": "series",
+   "name": "Bait",
+   "poster": "https://image.tmdb.org/t/p/w342/gX9zWmUnrjCZEPpultvvFtSUb93.jpg",
+   "description": "IMDb 6.7 · Metacritic 85\nRiz Ahmed's comedy about a British actor auditioning for Bond; satire in the Extras vein.\nShah Latif is a struggling actor on the cusp of landing the role of a lifetime, only to find himself thrust into a full blown existential crisis and trippy conspiracy thriller all at the same time.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Science Fiction"
+   ],
+   "imdbRating": "6.7"
+  },
+  {
+   "id": "tt0434672",
+   "type": "series",
+   "name": "The Comeback",
+   "poster": "https://image.tmdb.org/t/p/w342/nFZF0ljINGUEa0wAW5d22Iqxjii.jpg",
+   "description": "IMDb 7.9 · Metacritic 68\nLinked to Broad City, Curb Your Enthusiasm, The Rehearsal, which you rated highly.\nFor Valerie Cherish, no price is too high to pay for clinging to the spotlight. Desperate to revive her career, she agrees to star in a reality TV series, allowing cameras to follow her every move as she lands a part on ",
+   "releaseInfo": "2005",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "7.9"
+  },
+  {
+   "id": "tt34385331",
+   "type": "series",
+   "name": "DTF St. Louis",
+   "poster": "https://image.tmdb.org/t/p/w342/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
+   "description": "IMDb 7.3 · Metacritic 70\nHBO dark comedy-drama with Jason Bateman and David Harbour; for fans of Enlightened and Task.\nA love triangle among three adults experiencing middle-age malaise leads to one of them ending up dead.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Mystery"
+   ],
+   "imdbRating": "7.3"
   }
  ]
 }

@@ -1,162 +1,65 @@
 {
  "metas": [
   {
-   "id": "tt22183852",
+   "id": "tt35410859",
    "type": "movie",
-   "name": "Tangles",
-   "poster": "https://image.tmdb.org/t/p/w342/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
-   "description": "Letterboxd 4.2 · Metacritic 74\nA young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter the",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Comedy"
-   ],
-   "imdbRating": "8.0"
-  },
-  {
-   "id": "tt32321285",
-   "type": "movie",
-   "name": "Josephine",
-   "poster": "https://image.tmdb.org/t/p/w342/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-   "description": "Letterboxd 4 · Metacritic 87\nLinked to Requiem for a Dream, Room, which you rated highly.\nAfter eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a wa",
+   "name": "Fjord",
+   "poster": "https://image.tmdb.org/t/p/w342/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
+   "description": "Online since 24 Nov 2026 · Letterboxd 3.7 · Metacritic 78\nYou gave this a thumbs up in an earlier digest.\nFollowing the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There",
    "releaseInfo": "2026",
    "genres": [
     "Drama",
-    "Thriller",
-    "Crime"
-   ],
-   "imdbRating": "8.0"
-  },
-  {
-   "id": "tt34385689",
-   "type": "movie",
-   "name": "Paper Tiger",
-   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-   "description": "Letterboxd 3.4 · Metacritic 81\nTwo brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering conseq",
-   "releaseInfo": "2026",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "6.9"
-  },
-  {
-   "id": "tt13652154",
-   "type": "movie",
-   "name": "Mouse",
-   "poster": "https://image.tmdb.org/t/p/w342/iKBFfOCdeu21lxxLxWaSAXxkmJ5.jpg",
-   "description": "Letterboxd 4 · Metacritic 88\nIn 2002 Arkansas, Callie and Minnie’s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie’s mother.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "8.0"
-  },
-  {
-   "id": "tt2056785",
-   "type": "movie",
-   "name": "Wildwood",
-   "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-   "description": "Letterboxd 4.4 · Metacritic 87\nPrue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a mu",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Fantasy",
-    "Adventure"
-   ],
-   "imdbRating": "8.6"
-  },
-  {
-   "id": "tt39328391",
-   "type": "movie",
-   "name": "Coward",
-   "poster": "https://image.tmdb.org/t/p/w342/dEi27lMyBkUQSUO366DMg0lN8JS.jpg",
-   "description": "Letterboxd 4 · Metacritic 66\nSurrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "imdbRating": "7.4"
-  },
-  {
-   "id": "tt36639956",
-   "type": "movie",
-   "name": "Iron Boy",
-   "poster": "https://image.tmdb.org/t/p/w342/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
-   "description": "Letterboxd 4.2 · Metacritic 84\n11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A d",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Family"
-   ],
-   "imdbRating": "8.0"
-  },
-  {
-   "id": "tt37118301",
-   "type": "movie",
-   "name": "Minotaur",
-   "poster": "https://image.tmdb.org/t/p/w342/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
-   "description": "Letterboxd 3.7 · Metacritic 91\nWhen Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life ac",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Crime",
     "Thriller"
    ],
    "imdbRating": "7.6"
   },
   {
-   "id": "tt31450459",
+   "id": "tt33764258",
    "type": "movie",
-   "name": "Digger",
-   "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-   "description": "Letterboxd 3.9 · Metacritic 46\nYou gave this a thumbs up in an earlier digest.\nThe most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+   "name": "The Odyssey",
+   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "description": "Online since 17 Nov 2026 · Letterboxd 4.3 · Metacritic 88\nNolan's Odyssey: big canvas, but the most acclaimed studio film of the year.\nOdysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, ",
    "releaseInfo": "2026",
    "genres": [
-    "Comedy",
-    "Drama"
+    "Adventure",
+    "Fantasy",
+    "Action"
    ],
-   "imdbRating": "7.5"
+   "imdbRating": "8.3"
   },
   {
-   "id": "tt35511966",
+   "id": "tt41593493",
    "type": "movie",
-   "name": "LA BOLA NEGRA",
-   "poster": "https://image.tmdb.org/t/p/w342/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
-   "description": "Letterboxd 4.5 · Metacritic 77\nYou gave this a thumbs up in an earlier digest.\nThe intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "War",
-    "History"
-   ],
-   "imdbRating": "8.2"
-  },
-  {
-   "id": "tt44766123",
-   "type": "movie",
-   "name": "NAZA",
-   "poster": "https://image.tmdb.org/t/p/w342/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-   "description": "Letterboxd 4.5 · Metacritic 93\nLinked to For Sama, which you rated highly.\nFilmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "name": "Avedon",
+   "poster": "https://image.tmdb.org/t/p/w342/ziyEHM0P1TgvhVXIqqguoMAD0TJ.jpg",
+   "description": "Online since 11 Nov 2026 · Letterboxd 3.7 · Metacritic 81\nRichard Avedon's photographs didn't just reflect culture, they shaped it, and continue to do so. The feature documentary AVEDON traces the life and legacy of an artist who used fashion, portraiture, and commercial photog",
    "releaseInfo": "2026",
    "genres": [
     "Documentary",
-    "War"
+    "Biography"
    ],
-   "imdbRating": "8.4"
+   "imdbRating": "7.6"
+  },
+  {
+   "id": "tt39602215",
+   "type": "movie",
+   "name": "The Samurai and the Prisoner",
+   "poster": "https://image.tmdb.org/t/p/w342/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
+   "description": "Online since 6 Nov 2026 · Letterboxd 3.6 · Metacritic 84\nWhen Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his c",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "History"
+   ],
+   "imdbRating": "7.0"
   },
   {
    "id": "tt37803364",
    "type": "movie",
    "name": "Possible Love",
    "poster": "https://image.tmdb.org/t/p/w342/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-   "description": "Letterboxd 4.1 · Metacritic 95\nA laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
+   "description": "Online since 5 Nov 2026 · Letterboxd 4.1 · Metacritic 95\nA laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
    "releaseInfo": "2026",
    "genres": [
     "Drama",
@@ -165,29 +68,56 @@
    "imdbRating": "7.6"
   },
   {
-   "id": "tt50368122",
+   "id": "tt34206385",
    "type": "movie",
-   "name": "Talking to Men Who Have Sex",
-   "poster": "https://image.tmdb.org/t/p/w342/x8jaeNa9ofD5i89gqfqBHUOotBj.jpg",
-   "description": "Letterboxd 3.8\nIn the privacy of their bedrooms, a filmmaker listens as men of her generation talk to her about sex. As they open up, she seeks to understand how violence can creep into our sexual lives, often without us even realizing",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentary"
-   ],
-   "imdbRating": "6.0"
-  },
-  {
-   "id": "tt27541205",
-   "type": "movie",
-   "name": "Queen at Sea",
-   "poster": "https://image.tmdb.org/t/p/w342/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
-   "description": "Letterboxd 3.8 · Metacritic 86\nAs advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and ",
+   "name": "Primetime",
+   "poster": "https://image.tmdb.org/t/p/w342/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+   "description": "Online since 3 Nov 2026 · Letterboxd 3.6 · Metacritic 68\nIn 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
    "releaseInfo": "2026",
    "genres": [
     "Drama",
-    "Thriller"
+    "Thriller",
+    "Biography"
    ],
-   "imdbRating": "7.5"
+   "imdbRating": "6.8"
+  },
+  {
+   "id": "tt33451014",
+   "type": "movie",
+   "name": "The Beloved",
+   "poster": "https://image.tmdb.org/t/p/w342/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
+   "description": "Online since 20 Oct 2026 · Letterboxd 3.8\nLinked to Aftersun, Manchester by the Sea, The Whale, which you rated highly.\nAcclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with h",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "7.2"
+  },
+  {
+   "id": "tt33095251",
+   "type": "movie",
+   "name": "Tony",
+   "poster": "https://image.tmdb.org/t/p/w342/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+   "description": "Online since 15 Sep 2026 · Letterboxd 3.8 · Metacritic 75\nLinked to Club Kid, Me and Earl and the Dying Girl, Triangle of Sadness, which you rated highly.\nA 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Biography"
+   ],
+   "imdbRating": "7.2"
+  },
+  {
+   "id": "tt37660506",
+   "type": "movie",
+   "name": "Lost Land",
+   "poster": "https://image.tmdb.org/t/p/w342/sykR3tfyn33YiwKbmxDoJi9vnlW.jpg",
+   "description": "Online since 12 Sep 2026 · Letterboxd 3.9\nIn the hope of reuniting with their scattered family, four-year-old Shafi and his nine-year-old sister Somira leave a Rohingya refugee camp in Bangladesh on a perilous journey to reach Malaysia.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "7.2"
   },
   {
    "id": "tt39151344",
@@ -200,45 +130,6 @@
     "Drama"
    ],
    "imdbRating": "7.2"
-  },
-  {
-   "id": "tt39094466",
-   "type": "movie",
-   "name": "Look Back",
-   "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
-   "description": "Letterboxd 4 · Metacritic 76\nLinked to Nobody Knows, which you rated highly.\nPopular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a compe",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama"
-   ],
-   "imdbRating": "7.6"
-  },
-  {
-   "id": "tt37801860",
-   "type": "movie",
-   "name": "Imperium",
-   "poster": "https://image.tmdb.org/t/p/w342/txm24fir8YmUFBlWTd7jdK9FSfp.jpg",
-   "description": "Letterboxd 3.6\nYou gave this a thumbs up in an earlier digest.\nA visual journey through the vastness of the Soviet Union, composed exclusively of archival footage shot between 1970 and 1973 by a group of Italian filmmakers. From the nomadic encampments of Central Asia to Red Square,",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentary",
-    "History"
-   ],
-   "imdbRating": "7.2"
-  },
-  {
-   "id": "tt36985382",
-   "type": "movie",
-   "name": "Furies",
-   "poster": "https://image.tmdb.org/t/p/w342/w6L7SBFDv6uo93ZbIFaFddMuyLe.jpg",
-   "description": "Letterboxd 3.8 · Metacritic 80\nDuring Lebanon's corruption-fueled economic collapse, the banks freeze millions of depositors out of their own life savings. Maro, a determined single mom, and her wild-hearted sister Dalia begin to scheme a daring, all-",
-   "releaseInfo": "2026",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "7.4"
   },
   {
    "id": "tt37675860",
@@ -255,51 +146,78 @@
    "imdbRating": "7.6"
   },
   {
-   "id": "tt33095251",
+   "id": "tt36543744",
    "type": "movie",
-   "name": "Tony",
-   "poster": "https://image.tmdb.org/t/p/w342/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-   "description": "Letterboxd 3.8 · Metacritic 75\nLinked to Club Kid, Me and Earl and the Dying Girl, Triangle of Sadness, which you rated highly.\nA 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+   "name": "Bouchra",
+   "poster": "https://image.tmdb.org/t/p/w342/vphG0OWe7kL0P5xzQJiGNwKZ4EU.jpg",
+   "description": "Online since 21 Aug 2026 · Letterboxd 3.8 · Metacritic 65\nAdult animated drama about a queer Moroccan woman, in the vein of Persepolis and Flee.\nWrestling with writer’s block for her first film, Bouchra, a queer Moroccan jackal living in NYC, starts having difficult yet overdue phone calls with her mother in Casablanca that begin influencing t",
    "releaseInfo": "2026",
    "genres": [
+    "Animation",
     "Drama",
-    "Comedy",
-    "Biography"
+    "Comedy"
    ],
-   "imdbRating": "7.2"
+   "imdbRating": "6.7"
   },
   {
-   "id": "tt41592057",
+   "id": "tt36842933",
    "type": "movie",
-   "name": "Everytime",
-   "poster": "https://image.tmdb.org/t/p/w342/lbZ7ltgw8xiKfCEXme8GO5HcV9z.jpg",
-   "description": "Letterboxd 3.8 · Metacritic 92\nA tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past an",
+   "name": "Just an Illusion",
+   "poster": "https://image.tmdb.org/t/p/w342/zkQdcvpjZwUzIfHWJkbPi6wrwY3.jpg",
+   "description": "Online since 19 Aug 2026 · Letterboxd 3.8\nLinked to Moonrise Kingdom, Rushmore, which you rated highly.\nIn 1985 suburban Paris, 12-year-old Vincent lives with his distant older brother and quarrelling parents. Amid laughter and unease, he navigates friendship and first love, while beginning to confront the adult world.",
    "releaseInfo": "2026",
    "genres": [
+    "Comedy",
     "Drama"
    ],
-   "imdbRating": "7.2"
+   "imdbRating": "7.3"
   },
   {
-   "id": "tt39602215",
+   "id": "tt35674521",
    "type": "movie",
-   "name": "The Samurai and the Prisoner",
-   "poster": "https://image.tmdb.org/t/p/w342/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
-   "description": "Letterboxd 3.6 · Metacritic 84\nWhen Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his c",
+   "name": "Rose of Nevada",
+   "poster": "https://image.tmdb.org/t/p/w342/1x34FPfKP8uYO7LlzopbHpJFGAh.jpg",
+   "description": "Online since 18 Aug 2026 · Letterboxd 3.5 · Metacritic 84\nMark Jenkin's eerie Cornish folk mystery, close to the slow, strange cinema you rate highly.\nWhen a fishing boat, the Rose of Nevada, lost with all hands 30 years ago, mysteriously reappears in the old harbour of a forgotten Cornish village, for those who remember, it’s surely a sign. The boa",
    "releaseInfo": "2026",
    "genres": [
-    "Drama",
     "Mystery",
-    "History"
+    "Drama",
+    "Fantasy"
    ],
-   "imdbRating": "7.0"
+   "imdbRating": "6.2"
+  },
+  {
+   "id": "tt28326501",
+   "type": "movie",
+   "name": "The Little Sister",
+   "poster": "https://image.tmdb.org/t/p/w342/gzTNITDGOjgrd3QPJfuqSYCjDls.jpg",
+   "description": "Online since 7 Aug 2026 · Letterboxd 3.5 · Metacritic 71\nLinked to La Gradiva, which you rated highly.\nWhen Fatima leaves her close-knit suburban family to study philosophy in Paris, she finds herself caught between her religious upbringing and the freedom of student life in the city.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "imdbRating": "6.8"
+  },
+  {
+   "id": "tt35492581",
+   "type": "movie",
+   "name": "Kontinental '25",
+   "poster": "https://image.tmdb.org/t/p/w342/zilOI4BxPxKK3BbyJSHEdOTiTaJ.jpg",
+   "description": "Online since 1 Aug 2026 · Letterboxd 3.5 · Metacritic 78\nRadu Jude's dry Romanian satire; fits your taste for 4 Months, 3 Weeks and Toni Erdmann-style deadpan.\nOrsolya is a bailiff in Cluj, the main city in Transylvania. One day she has to evict a homeless man from a cellar, an action with tragic consequences that triggers a moral crisis which Orsolya must w",
+   "releaseInfo": "2025",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "imdbRating": "6.7"
   },
   {
    "id": "tt39143902",
    "type": "movie",
    "name": "Leviticus",
    "poster": "https://image.tmdb.org/t/p/w342/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
-   "description": "Letterboxd 3.7 · Metacritic 83\nTwo teenage boys must escape a violent entity that takes the form of the person they desire most:  each other.",
+   "description": "Online since 28 Jul 2026 · Letterboxd 3.7 · Metacritic 83\nTwo teenage boys must escape a violent entity that takes the form of the person they desire most:  each other.",
    "releaseInfo": "2026",
    "genres": [
     "Horror",
@@ -309,30 +227,71 @@
    "imdbRating": "6.4"
   },
   {
-   "id": "tt35410859",
+   "id": "tt30827810",
    "type": "movie",
-   "name": "Fjord",
-   "poster": "https://image.tmdb.org/t/p/w342/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
-   "description": "Letterboxd 3.7 · Metacritic 78\nYou gave this a thumbs up in an earlier digest.\nFollowing the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There",
+   "name": "I Love Boosters",
+   "poster": "https://image.tmdb.org/t/p/w342/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+   "description": "Online since 23 Jun 2026 · Letterboxd 3.8 · Metacritic 70\nBoots Riley's absurdist heist comedy, from the director of Sorry to Bother You.\nA group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.",
    "releaseInfo": "2026",
    "genres": [
-    "Drama",
-    "Thriller"
+    "Comedy",
+    "Science Fiction",
+    "Crime"
+   ],
+   "imdbRating": "6.6"
+  },
+  {
+   "id": "tt34762801",
+   "type": "movie",
+   "name": "Love Letters",
+   "poster": "https://image.tmdb.org/t/p/w342/nedWOSKUvZf2J0oLjYCk44rob2l.jpg",
+   "description": "Letterboxd 4\nLinked to The Worst Person in the World, which you rated highly.\nCéline, 32, is expecting her first child. But Céline is not pregnant. In three months, it is Nadia, her wife, who will give birth to their daughter.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "6.8"
+  },
+  {
+   "id": "tt35695538",
+   "type": "movie",
+   "name": "My Father's Shadow",
+   "poster": "https://image.tmdb.org/t/p/w342/pwxgAsfKviP8pt6LHbU97N0UV9l.jpg",
+   "description": "Letterboxd 4.2 · Metacritic 85\nTwo young brothers explore Lagos with their estranged father during the 1993 Nigerian election crisis, witnessing both the city's magnitude and their father's daily struggles as political unrest threatens their journey h",
+   "releaseInfo": "2025",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "7.3"
+  },
+  {
+   "id": "tt35522483",
+   "type": "movie",
+   "name": "Nirvanna the Band the Show the Movie",
+   "poster": "https://image.tmdb.org/t/p/w342/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
+   "description": "Letterboxd 4.2 · Metacritic 80\nWhen their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Science Fiction",
+    "Adventure"
    ],
    "imdbRating": "7.6"
   },
   {
-   "id": "tt11826250",
+   "id": "tt14883538",
    "type": "movie",
-   "name": "Gugu's World",
-   "poster": "https://image.tmdb.org/t/p/w342/3BFxMOi3HFsOGHEojiRI4hk1500.jpg",
-   "description": "Letterboxd 4\nYou gave this a thumbs up in an earlier digest.\nGugu, a boy nearly 12 years old with a passion for soccer, lives with his grandmother, Dilma, a retired teacher who raised him in a free and loving environment, fostering a life of both security and creativity. With his ",
-   "releaseInfo": "2026",
+   "name": "Arco",
+   "poster": "https://image.tmdb.org/t/p/w342/mWlvHFxTDhq9O5WSOHywa32QIez.jpg",
+   "description": "Letterboxd 3.9 · Metacritic 72\nTen-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him ",
+   "releaseInfo": "2025",
    "genres": [
-    "Drama",
-    "Family"
+    "Animation",
+    "Adventure",
+    "Science Fiction"
    ],
-   "imdbRating": "7.6"
+   "imdbRating": "7.2"
   }
  ]
 }
