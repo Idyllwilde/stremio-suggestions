@@ -241,6 +241,20 @@
    "imdbRating": "6.6"
   },
   {
+   "id": "tt34379307",
+   "type": "movie",
+   "name": "Is God Is",
+   "poster": "https://image.tmdb.org/t/p/w342/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
+   "description": "Online since 2 Jun 2026 · Letterboxd 3.6 · Metacritic 83\nTwo sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mystery"
+   ],
+   "imdbRating": "6.5"
+  },
+  {
    "id": "tt34762801",
    "type": "movie",
    "name": "Love Letters",
@@ -254,6 +268,20 @@
    "imdbRating": "6.8"
   },
   {
+   "id": "tt37161608",
+   "type": "movie",
+   "name": "The Serpent's Skin",
+   "poster": "https://image.tmdb.org/t/p/w342/ui9LRsRX3YZiG210wagR6pI7IBS.jpg",
+   "description": "Letterboxd 3 · Metacritic 85\nTwo young women form a romantic bond after discovering they have supernatural powers. Their insecurities unknowingly release a demon, which possesses one of their exes and begins feeding on their frie",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror",
+    "Romance",
+    "Fantasy"
+   ],
+   "imdbRating": "4.9"
+  },
+  {
    "id": "tt35695538",
    "type": "movie",
    "name": "My Father's Shadow",
@@ -264,6 +292,18 @@
     "Drama"
    ],
    "imdbRating": "7.3"
+  },
+  {
+   "id": "tt36874833",
+   "type": "movie",
+   "name": "Pompei: Below the Clouds",
+   "poster": "https://image.tmdb.org/t/p/w342/xbmmOezxwLIOdjq7adujO6RyjTs.jpg",
+   "description": "Letterboxd 3.5\nGianfranco Rosi's observational documentary about Naples and Pompeii.\nNaples faces dual volcanic threats from Vesuvius and Campi Flegrei. Amid increasing tremors, archaeologists work as residents live anxiously, haunted by Pompeii's fate while emergency services strain.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Documentary"
+   ],
+   "imdbRating": "6.9"
   },
   {
    "id": "tt35522483",
@@ -280,6 +320,19 @@
    "imdbRating": "7.6"
   },
   {
+   "id": "tt31189315",
+   "type": "movie",
+   "name": "Father Mother Sister Brother",
+   "poster": "https://image.tmdb.org/t/p/w342/96O3Ol3f2veMxAxYqsML8rOumB9.jpg",
+   "description": "Letterboxd 3.1 · Metacritic 76\nJim Jarmusch's deadpan family triptych; you rated his kind of dry, quiet comedy highly.\nEstranged siblings reunite after years apart, forced to confront unresolved tensions and reevaluate their strained relationships with their emotionally distant parents.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "6.5"
+  },
+  {
    "id": "tt14883538",
    "type": "movie",
    "name": "Arco",
@@ -292,6 +345,20 @@
     "Science Fiction"
    ],
    "imdbRating": "7.2"
+  },
+  {
+   "id": "tt28083456",
+   "type": "movie",
+   "name": "Is This Thing On?",
+   "poster": "https://image.tmdb.org/t/p/w342/YD6QzcokTMe3EViM0hLbNCxf4y.jpg",
+   "description": "Letterboxd 3.4 · Metacritic 72\nAs their marriage quietly unravels, Alex faces middle age and an impending divorce, seeking new purpose in the New York comedy scene while Tess confronts the sacrifices she made for their family—forci",
+   "releaseInfo": "2025",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "imdbRating": "6.7"
   }
  ]
 }
