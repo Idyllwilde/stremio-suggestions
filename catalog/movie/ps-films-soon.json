@@ -158,6 +158,20 @@
    "runtime": "2h22min"
   },
   {
+   "id": "tt29279937",
+   "type": "movie",
+   "name": "Elephants in the Fog",
+   "poster": "https://image.tmdb.org/t/p/w342/tqhJCIYIVNJzI3DXV6tX0VAv20F.jpg",
+   "description": "In cinemas since 20 May 2026, no online date yet · Letterboxd 3.9\nA Cannes Un Certain Regard debut about Kathmandu's transgender community, in the line of queer festival dramas you rated highly like And Then We Danced and BPM.\nIn a small Nepalese village nestled in the heart of a forest populated by wild elephants, Pirati is the matriarch of a Kinnar community. She dreams of escaping to a “normal” life with the man she is i",
+   "releaseInfo": "2026",
+   "genres": [
+    "Thriller",
+    "Drama"
+   ],
+   "imdbRating": "7.3",
+   "runtime": "1h48min"
+  },
+  {
    "id": "tt41592057",
    "type": "movie",
    "name": "Everytime",
@@ -169,21 +183,6 @@
    ],
    "imdbRating": "7.2",
    "runtime": "1h59min"
-  },
-  {
-   "id": "tt34385689",
-   "type": "movie",
-   "name": "Paper Tiger",
-   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-   "description": "In cinemas since 16 May 2026, no online date yet · Letterboxd 3.4 · Metacritic 81\nTwo brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering conseq",
-   "releaseInfo": "2026",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "7.0",
-   "runtime": "1h55min"
   },
   {
    "id": "tt22183852",
@@ -199,6 +198,20 @@
    ],
    "imdbRating": "8.0",
    "runtime": "1h42min"
+  },
+  {
+   "id": "tt35854741",
+   "type": "movie",
+   "name": "Flies",
+   "poster": "https://image.tmdb.org/t/p/w342/8msXampT9kNOyyKaWkfGZ0bZIzR.jpg",
+   "description": "In cinemas since 18 Feb 2026, no online date yet · Letterboxd 3.9\nFernando Eimbcke's black-and-white deadpan comedy about a lonely woman and a boy, in the quiet, melancholic register of Perfect Days and Paterson.\nOlga lives a strictly regulated life without attachments in a vast apartment block. When out of financial necessity she rents a room in her apartment to a man who also sneaks-in his nine-year-old son,",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "imdbRating": "7.3",
+   "runtime": "1h41min"
   },
   {
    "id": "tt27541205",

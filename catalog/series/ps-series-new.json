@@ -312,6 +312,21 @@
    "runtime": "15h15min"
   },
   {
+   "id": "tt14671678",
+   "type": "series",
+   "name": "Deadloch",
+   "poster": "https://image.tmdb.org/t/p/w342/7rI7T4AfSzOx0Rqw73AusyIpeXf.jpg",
+   "description": "IMDb 7.5 · Metacritic 79\nAn Australian satire of the small-town murder drama, mixing the crime of Mare of Easttown with the comic bite of Veep; season 2 came out this year.\nTwo vastly different female detectives are thrown together to solve the murder of a local man in the sleepy seaside hamlet of Deadloch.",
+   "releaseInfo": "2023",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "imdbRating": "7.5",
+   "runtime": "12h46min"
+  },
+  {
    "id": "tt34385331",
    "type": "series",
    "name": "DTF St. Louis",
