@@ -1,20 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt47021035",
-   "type": "series",
-   "name": "Cunk on Cinema",
-   "poster": "https://image.tmdb.org/t/p/w342/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
-   "description": "IMDb 7.4 · Metacritic 69\nYou gave this a thumbs up in an earlier digest.\nPhilomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of A",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Documentary"
-   ],
-   "imdbRating": "7.4",
-   "runtime": "1h30min"
-  },
-  {
    "id": "tt36153709",
    "type": "series",
    "name": "The Fall and Rise of Reggie Dinkins",
@@ -26,7 +12,7 @@
     "Sport"
    ],
    "imdbRating": "6.9",
-   "runtime": "7h00min"
+   "runtime": "6h18min"
   },
   {
    "id": "tt31438328",
@@ -74,14 +60,14 @@
    "type": "series",
    "name": "Phony",
    "poster": "https://image.tmdb.org/t/p/w342/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
-   "description": "IMDb 6.5 · Metacritic 78\nAfter waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+   "description": "IMDb 6.7 · Metacritic 78\nAfter waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
    "releaseInfo": "2026",
    "genres": [
     "Comedy",
     "Drama",
     "Mystery"
    ],
-   "imdbRating": "6.5",
+   "imdbRating": "6.7",
    "runtime": "3h44min"
   },
   {
@@ -97,7 +83,7 @@
     "Biography"
    ],
    "imdbRating": "7.3",
-   "runtime": "13h36min"
+   "runtime": "13h43min"
   },
   {
    "id": "tt33270224",
@@ -124,7 +110,20 @@
     "Thriller"
    ],
    "imdbRating": "7.1",
-   "runtime": "6h44min"
+   "runtime": "6h31min"
+  },
+  {
+   "id": "tt21097264",
+   "type": "series",
+   "name": "East of Eden",
+   "poster": "https://image.tmdb.org/t/p/w342/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
+   "description": "IMDb 8.0 · Metacritic 80\nZoe Kazan's limited series of East of Eden with Florence Pugh; a weighty literary drama in the line of Olive Kitteridge, which you rated highly.\nIn the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "8.0",
+   "runtime": "6h54min"
   },
   {
    "id": "tt35949226",
@@ -240,19 +239,19 @@
    "runtime": "3h52min"
   },
   {
-   "id": "tt27557289",
+   "id": "tt33265765",
    "type": "series",
-   "name": "The Boroughs",
-   "poster": "https://image.tmdb.org/t/p/w342/oKxBWbXmnWFO2Wh1QRTtshdfIRa.jpg",
-   "description": "IMDb 7.2 · Metacritic 71\nIn a seemingly perfect retirement community, a crew of unlikely heroes must stop an otherworldly threat from stealing the one thing they don't have: time.",
+   "name": "Legends",
+   "poster": "https://image.tmdb.org/t/p/w342/eYYTgBtsvvA3fC1feyvoqv0G9Gl.jpg",
+   "description": "IMDb 7.8 · Metacritic 76\nSteve Coogan in a Neil Forsyth drama about civil servants sent undercover in 90s drug gangs; Coogan is in I'm Alan Partridge, one of your favourites.\nAs drugs flood the streets of '90s Britain, a team of civil servants is thrust undercover to topple the gangs behind it.",
    "releaseInfo": "2026",
    "genres": [
-    "Mystery",
-    "Science Fiction",
-    "Adventure"
+    "Drama",
+    "Crime",
+    "Action"
    ],
-   "imdbRating": "7.2",
-   "runtime": "6h09min"
+   "imdbRating": "7.8",
+   "runtime": "5h51min"
   },
   {
    "id": "tt14403178",
@@ -340,6 +339,51 @@
    ],
    "imdbRating": "7.3",
    "runtime": "5h53min"
+  },
+  {
+   "id": "tt39374202",
+   "type": "series",
+   "name": "Dirty Business",
+   "poster": "https://image.tmdb.org/t/p/w342/fZmwNjzVgSKXX9nfjI1sZBgxXLy.jpg",
+   "description": "IMDb 8.4\nChannel 4 docudrama with David Thewlis about villagers exposing a polluting water company; angry British drama like Chernobyl, which you rated highly.\nTwo amateur detectives in an Oxfordshire village discover dying fish in their river. When they contact the water company for answers, the company's odd, evasive response prompts them to launch an inve",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Documentary"
+   ],
+   "imdbRating": "8.4",
+   "runtime": "2h35min"
+  },
+  {
+   "id": "tt31709373",
+   "type": "series",
+   "name": "How to Get to Heaven from Belfast",
+   "poster": "https://image.tmdb.org/t/p/w342/6lFI03QZgXwGZLKtzUw4L8ZnyBv.jpg",
+   "description": "IMDb 7.3 · Metacritic 79\nLisa McGee's dark comic mystery about three friends and a suspicious death; from the Derry Girls creator, with the sharp tragicomedy of Fleabag.\nThree lifelong pals embark on a chaotic quest to solve the mystery of their old friend's suspicious death and keep their own dark secret under wraps.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "imdbRating": "7.3",
+   "runtime": "6h38min"
+  },
+  {
+   "id": "tt38504111",
+   "type": "series",
+   "name": "Small Prophets",
+   "poster": "https://image.tmdb.org/t/p/w342/39pC4gr8GTD7dDcuoGLbbyZSyTk.jpg",
+   "description": "IMDb 8.1 · Metacritic 87\nMackenzie Crook's gentle, odd comedy about a lonely man and something magical in his shed; from the Detectorists creator and close to Joe Pera Talks With You.\nThe magical and mundane unfold in a suburban shed as a lonely man stumbles on the supernatural.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "imdbRating": "8.1",
+   "runtime": "2h58min"
   }
  ]
 }

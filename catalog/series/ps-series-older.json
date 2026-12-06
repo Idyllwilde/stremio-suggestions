@@ -1,6 +1,19 @@
 {
  "metas": [
   {
+   "id": "tt4677934",
+   "type": "series",
+   "name": "Documentary Now!",
+   "poster": "https://image.tmdb.org/t/p/w342/qqj9BRWRHa0sX7o1qvHGirQ8TNe.jpg",
+   "description": "IMDb 8.1 · Metacritic 80\nLinked to Boris, Jury Duty, Nathan For You, which you rated highly.\nLoving parodies of some of the world's best-known documentaries. Each episode is shot in a different style of documentary filmmaking, and honors some of the most important stories that didn't actually happen.",
+   "releaseInfo": "2015",
+   "genres": [
+    "Comedy"
+   ],
+   "imdbRating": "8.1",
+   "runtime": "10h24min"
+  },
+  {
    "id": "tt0141842",
    "type": "series",
    "name": "The Sopranos",
@@ -15,19 +28,6 @@
    "runtime": "78h13min"
   },
   {
-   "id": "tt4082744",
-   "type": "series",
-   "name": "Detectorists",
-   "poster": "https://image.tmdb.org/t/p/w342/5BCQaZ8HrLjq6diLsIQxZuzXqiK.jpg",
-   "description": "IMDb 8.6\nLinked to Peep Show, which you rated highly.\nThe lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
-   "releaseInfo": "2014",
-   "genres": [
-    "Comedy"
-   ],
-   "imdbRating": "8.6",
-   "runtime": "8h42min"
-  },
-  {
    "id": "tt0459159",
    "type": "series",
    "name": "The Thick of It",
@@ -39,6 +39,62 @@
    ],
    "imdbRating": "8.7",
    "runtime": "10h38min"
+  },
+  {
+   "id": "tt6078096",
+   "type": "series",
+   "name": "High Maintenance",
+   "poster": "https://image.tmdb.org/t/p/w342/qmYqwOW0QTkJy1UGUsM2t0Kowpu.jpg",
+   "description": "IMDb 8.1 · Metacritic 81\nLinked to Barry, Curb Your Enthusiasm, How To With John Wilson, which you rated highly.\nJump into the daily routines of a diverse group of New Yorkers and how they light things up. “The Guy” is a nameless pot deliveryman whose client base includes an eccentric group of characters with neuroses as diverse as",
+   "releaseInfo": "2016",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.1",
+   "runtime": "17h00min"
+  },
+  {
+   "id": "tt7472896",
+   "type": "series",
+   "name": "Mr Inbetween",
+   "poster": "https://image.tmdb.org/t/p/w342/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
+   "description": "IMDb 8.7 · Metacritic 75\nLinked to Barry, Breaking Bad, which you rated highly.\nRay Shoesmith is a father, ex-husband, boyfriend and best friend: tough roles to juggle in the modern age. Even harder when you’re a criminal for hire.",
+   "releaseInfo": "2018",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Comedy"
+   ],
+   "imdbRating": "8.7",
+   "runtime": "11h36min"
+  },
+  {
+   "id": "tt5619658",
+   "type": "series",
+   "name": "Flowers",
+   "poster": "https://image.tmdb.org/t/p/w342/7w6t1Rj49awAOfdepo1nkCw3xGC.jpg",
+   "description": "IMDb 8.0 · Metacritic 77\nLinked to Fleabag, Shameless, which you rated highly.\nDark comedy about the eccentric members of the Flowers family. Maurice and Deborah are barely together but yet to divorce. They live with Maurice's batty mother and their maladjusted twin children.",
+   "releaseInfo": "2016",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.0",
+   "runtime": "4h59min"
+  },
+  {
+   "id": "tt0103466",
+   "type": "series",
+   "name": "The Larry Sanders Show",
+   "poster": "https://image.tmdb.org/t/p/w342/uAYwC1jnIgwjaIAhy4SE9nnRgwN.jpg",
+   "description": "IMDb 8.5 · Metacritic 95\nLinked to Boris, Curb Your Enthusiasm, which you rated highly.\nComic Garry Shandling draws upon his own talk show experiences to create the character of Larry Sanders, a paranoid, insecure host of a late night talk show. Larry, along with his obsequious TV sidekick Hank Kingsley and",
+   "releaseInfo": "1992",
+   "genres": [
+    "Comedy"
+   ],
+   "imdbRating": "8.5",
+   "runtime": "35h56min"
   },
   {
    "id": "tt8199790",
@@ -55,60 +111,32 @@
    "runtime": "6h06min"
   },
   {
-   "id": "tt4370596",
+   "id": "tt7524382",
    "type": "series",
-   "name": "Better Things",
-   "poster": "https://image.tmdb.org/t/p/w342/oydV7sWkFSBvHK57DfbPZzz4aDJ.jpg",
-   "description": "IMDb 7.9 · Metacritic 88\nLinked to Fleabag, Girls, Somebody Somewhere, which you rated highly.\nSam Fox is a single, working actor with no filter trying to raise her three daughters – Max, Frankie and Duke – in Los Angeles. She is mom, dad, referee and the cops.",
-   "releaseInfo": "2016",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "7.9",
-   "runtime": "22h34min"
-  },
-  {
-   "id": "tt0129690",
-   "type": "series",
-   "name": "I'm Alan Partridge",
-   "poster": "https://image.tmdb.org/t/p/w342/koh80SEzUnqVt9p7rkyNN4eB7pz.jpg",
-   "description": "IMDb 8.6\nLinked to Peep Show, which you rated highly.\nThe fortunes of a former chat show host who is reduced to a lowly slot on Radio Norwich. Alan Partridge is divorced, living in a travel tavern, and desperate for a return to television.",
-   "releaseInfo": "1997",
+   "name": "Stath Lets Flats",
+   "poster": "https://image.tmdb.org/t/p/w342/6jsY1d4IfHa9ytsgWn1lxSMdMAb.jpg",
+   "description": "IMDb 7.6\nJamie Demetriou's awkward estate-agent comedy, the same cringe register as Peep Show and The Office.\nFollows incompetent Greek-Cypriot lettings agent Stath, who works for the family business, Michael and Eagle. While Stath wrestles not to be outshone by their top agent, ruthlessly ambitious Carole, t",
+   "releaseInfo": "2018",
    "genres": [
     "Comedy"
    ],
-   "imdbRating": "8.6",
-   "runtime": "5h38min"
+   "imdbRating": "7.6",
+   "runtime": "7h04min"
   },
   {
-   "id": "tt3032476",
+   "id": "tt2492296",
    "type": "series",
-   "name": "Better Call Saul",
-   "poster": "https://image.tmdb.org/t/p/w342/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
-   "description": "IMDb 9.0 · Metacritic 86\nLinked to Breaking Bad, Halt and Catch Fire, which you rated highly.\nSix years before Saul Goodman meets Walter White. We meet him when the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make end",
+   "name": "Show Me a Hero",
+   "poster": "https://image.tmdb.org/t/p/w342/dDxqWY5Qpcy6Smf7SGvGRlf7u6e.jpg",
+   "description": "IMDb 7.9 · Metacritic 85\nDavid Simon and Paul Haggis's HBO miniseries on a Yonkers housing fight, prestige drama with the weight of The Wire.\nMayor Nick Wasicsko took office in 1987 during Yonkers' worst crisis when federal courts ordered public housing to be built in the white, middle class side of town, dividing the city in a bitter battl",
    "releaseInfo": "2015",
    "genres": [
     "Crime",
-    "Drama"
-   ],
-   "imdbRating": "9.0",
-   "runtime": "52h58min"
-  },
-  {
-   "id": "tt2149175",
-   "type": "series",
-   "name": "The Americans",
-   "poster": "https://image.tmdb.org/t/p/w342/w1UBlxEXhbKe8sp0fxFZh7MqTce.jpg",
-   "description": "IMDb 8.4 · Metacritic 89\nLinked to Halt and Catch Fire, which you rated highly.\nSet during the Cold War period in the 1980s, The Americans is the story of Elizabeth and Philip Jennings, two Soviet KGB officers posing as an American married couple in the suburbs of Washington D.C. and their neighbor,",
-   "releaseInfo": "2013",
-   "genres": [
-    "Crime",
     "Drama",
-    "Mystery"
+    "History"
    ],
-   "imdbRating": "8.4",
-   "runtime": "60h35min"
+   "imdbRating": "7.9",
+   "runtime": "5h44min"
   },
   {
    "id": "tt4288182",
@@ -126,100 +154,33 @@
    "runtime": "20h36min"
   },
   {
-   "id": "tt18974452",
+   "id": "tt5460226",
    "type": "series",
-   "name": "Such Brave Girls",
-   "poster": "https://image.tmdb.org/t/p/w342/7g60yren32dIyR0ZsMFPXWn3vGt.jpg",
-   "description": "IMDb 7.4 · Metacritic 73\nLinked to Broad City, Fleabag, which you rated highly.\nSisters Josie and Billie and their single mother Deb navigate life armed with nothing but poor judgement and self-esteem exclusively tied to people who couldn't care less about them. They're vain, selfish, heavily in deb",
+   "name": "Search Party",
+   "poster": "https://image.tmdb.org/t/p/w342/8ldHjc3Hx29NKK0bfgaYZkIwQWN.jpg",
+   "description": "IMDb 7.6 · Metacritic 78\nLinked to Barry, Landscapers, The End of the F***ing World, which you rated highly.\nA dark comedy about four self-absorbed twenty-somethings who become entangled in an ominous mystery when a former college acquaintance suddenly disappears.",
+   "releaseInfo": "2016",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "imdbRating": "7.6",
+   "runtime": "20h12min"
+  },
+  {
+   "id": "tt19050000",
+   "type": "series",
+   "name": "Rain Dogs",
+   "poster": "https://image.tmdb.org/t/p/w342/cA3JlHtx24lEnflydTdX6TReAva.jpg",
+   "description": "IMDb 7.0 · Metacritic 87\nAn unconventional love story between a working-class single mum, her young daughter and a privileged gay man.\n\nA wild and punky tale of a mother's love for her daughter, of deep-rooted and passionate friendships, and of ",
    "releaseInfo": "2023",
    "genres": [
     "Comedy",
     "Drama"
    ],
-   "imdbRating": "7.4",
-   "runtime": "5h00min"
-  },
-  {
-   "id": "tt0103466",
-   "type": "series",
-   "name": "The Larry Sanders Show",
-   "poster": "https://image.tmdb.org/t/p/w342/uAYwC1jnIgwjaIAhy4SE9nnRgwN.jpg",
-   "description": "IMDb 8.5 · Metacritic 95\nLinked to Boris, Curb Your Enthusiasm, which you rated highly.\nComic Garry Shandling draws upon his own talk show experiences to create the character of Larry Sanders, a paranoid, insecure host of a late night talk show. Larry, along with his obsequious TV sidekick Hank Kingsley and",
-   "releaseInfo": "1992",
-   "genres": [
-    "Comedy"
-   ],
-   "imdbRating": "8.5",
-   "runtime": "35h56min"
-  },
-  {
-   "id": "tt0445114",
-   "type": "series",
-   "name": "Extras",
-   "poster": "https://image.tmdb.org/t/p/w342/oxiA2O4wRBCOzvfxYjNKZQuitQc.jpg",
-   "description": "IMDb 8.3 · Metacritic 83\nLinked to Arrested Development, Bojack Horseman, Boris, which you rated highly.\nAndy Millman gave up his day job five years ago in the hope of achieving the big time, but he’s yet to land a speaking part, let alone saunter down the red carpet to pick up an Oscar. He remains optimistic however, as ru",
-   "releaseInfo": "2005",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "8.3",
-   "runtime": "5h59min"
-  },
-  {
-   "id": "tt9140342",
-   "type": "series",
-   "name": "It's a Sin",
-   "poster": "https://image.tmdb.org/t/p/w342/tUaNS4b5TIiP1SwpHCYCbUoGpHG.jpg",
-   "description": "IMDb 8.6 · Metacritic 91\nLinked to Dying for Sex, Looking, which you rated highly.\nA chronicle of five friends during a decade in which everything changed, including the rise of AIDS.",
-   "releaseInfo": "2021",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "8.6",
-   "runtime": "3h53min"
-  },
-  {
-   "id": "tt10050772",
-   "type": "series",
-   "name": "I Think You Should Leave with Tim Robinson",
-   "poster": "https://image.tmdb.org/t/p/w342/26fMaTPRczCrTUOQ5svA1Db7l4h.jpg",
-   "description": "IMDb 8.1 · Metacritic 82\nLinked to Louie, The Rehearsal, which you rated highly.\nThere is no such thing as an ordinary interaction in this offbeat sketch comedy series that features a deep roster of guest stars.",
-   "releaseInfo": "2019",
-   "genres": [
-    "Comedy"
-   ],
-   "imdbRating": "8.1",
-   "runtime": "4h59min"
-  },
-  {
-   "id": "tt0080306",
-   "type": "series",
-   "name": "Yes Minister",
-   "poster": "https://image.tmdb.org/t/p/w342/2tFCZsypLY6UuRVEZVUeKqJsJAZ.jpg",
-   "description": "IMDb 8.6\nLinked to Veep, which you rated highly.\nSatirical sitcom set in the office of a UK Cabinet minister, Jim Hacker MP, who struggles with Civil Service bureaucracy and political machinations as he tries to get on with government business.",
-   "releaseInfo": "1980",
-   "genres": [
-    "Comedy",
-    "War"
-   ],
-   "imdbRating": "8.6",
-   "runtime": "10h30min"
-  },
-  {
-   "id": "tt1509004",
-   "type": "series",
-   "name": "Enlightened",
-   "poster": "https://image.tmdb.org/t/p/w342/aPd6u1Y5odygxtuxdfGD8TV3Uhw.jpg",
-   "description": "IMDb 7.5 · Metacritic 79\nLinked to Shameless, Transparent, which you rated highly.\nAfter a very public breakdown and a subsequent philosophical awakening in rehabilitation, Amy tries to get her life back together.",
-   "releaseInfo": "2011",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "7.5",
-   "runtime": "8h44min"
+   "imdbRating": "7.0",
+   "runtime": "3h41min"
   },
   {
    "id": "tt0306414",
@@ -237,102 +198,47 @@
    "runtime": "59h58min"
   },
   {
-   "id": "tt15614372",
+   "id": "tt5024912",
    "type": "series",
-   "name": "Tear Along the Dotted Line",
-   "poster": "https://image.tmdb.org/t/p/w342/jD8abZSQ9zMOsqr1M7zButnzCuz.jpg",
-   "description": "IMDb 8.5\nLinked to Bojack Horseman, which you rated highly.\nA cartoonist in Rome with his armadillo-for-a-conscience reflects on his path in life and a would-be love as he and his friends travel outside the city.",
-   "releaseInfo": "2021",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "8.5",
-   "runtime": "1h55min"
-  },
-  {
-   "id": "tt0804503",
-   "type": "series",
-   "name": "Mad Men",
-   "poster": "https://image.tmdb.org/t/p/w342/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
-   "description": "IMDb 8.7 · Metacritic 86\nLinked to Halt and Catch Fire, Succession, which you rated highly.\nSet in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
-   "releaseInfo": "2007",
-   "genres": [
-    "Drama"
-   ],
-   "imdbRating": "8.7",
-   "runtime": "73h45min"
-  },
-  {
-   "id": "tt0118273",
-   "type": "series",
-   "name": "Brass Eye",
-   "poster": "https://image.tmdb.org/t/p/w342/nCWMA285aPbdQ8x9ZcqSolOzUoo.jpg",
-   "description": "IMDb 8.6\nLinked to It's Always Sunny In Philadelphia, which you rated highly.\nInvestigative reporter Chris Morris puts modern Britain under the spotlight, and smacks the issues of the day till they bleed. He tackles weighty issues including animals, drugs, sex and skewered celebrities and politici",
-   "releaseInfo": "1997",
-   "genres": [
-    "Comedy"
-   ],
-   "imdbRating": "8.6",
-   "runtime": "2h18min"
-  },
-  {
-   "id": "tt8694364",
-   "type": "series",
-   "name": "Years and Years",
-   "poster": "https://image.tmdb.org/t/p/w342/u1FBsyMH9Tx7K5yzMnJsYRvNEKQ.jpg",
-   "description": "IMDb 8.2 · Metacritic 78\nLinked to Pluribus, which you rated highly.\nAs Britain is rocked by unstable political, economic and technological advances, members of the Lyons family converge on one crucial night in 2019. Over the next 15 years, the twists and turns of their everyday lives are",
-   "releaseInfo": "2019",
-   "genres": [
-    "Drama",
-    "War",
-    "Science Fiction"
-   ],
-   "imdbRating": "8.2",
-   "runtime": "5h45min"
-  },
-  {
-   "id": "tt6078096",
-   "type": "series",
-   "name": "High Maintenance",
-   "poster": "https://image.tmdb.org/t/p/w342/qmYqwOW0QTkJy1UGUsM2t0Kowpu.jpg",
-   "description": "IMDb 8.1 · Metacritic 81\nLinked to Barry, Curb Your Enthusiasm, How To With John Wilson, which you rated highly.\nJump into the daily routines of a diverse group of New Yorkers and how they light things up. “The Guy” is a nameless pot deliveryman whose client base includes an eccentric group of characters with neuroses as diverse as",
+   "name": "Insecure",
+   "poster": "https://image.tmdb.org/t/p/w342/sGMwPIE6m9QI3LzCRXnZG8opZtB.jpg",
+   "description": "IMDb 8.1 · Metacritic 84\nLinked to Broad City, Girls, Master of None, which you rated highly.\nFollows the awkward experiences and racy tribulations of a modern-day African-American woman.",
    "releaseInfo": "2016",
    "genres": [
     "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "imdbRating": "8.1",
+   "runtime": "21h47min"
+  },
+  {
+   "id": "tt7157248",
+   "type": "series",
+   "name": "The New Pope",
+   "poster": "https://image.tmdb.org/t/p/w342/lqIcuN2ORtCkCrGErghTp5Rrhec.jpg",
+   "description": "IMDb 8.0 · Metacritic 63\nLinked to Chernobyl, which you rated highly.\nAs Pope Pius XIII hangs between life and death in a coma, charming and sophisticated moderate English aristocrat Sir John Brannox is placed on the papal throne and adopts the name John Paul III. A sequel series to “The Y",
+   "releaseInfo": "2020",
+   "genres": [
     "Drama"
    ],
-   "imdbRating": "8.1",
-   "runtime": "17h00min"
+   "imdbRating": "8.0",
+   "runtime": "8h28min"
   },
   {
-   "id": "tt4677934",
+   "id": "tt7649694",
    "type": "series",
-   "name": "Documentary Now!",
-   "poster": "https://image.tmdb.org/t/p/w342/qqj9BRWRHa0sX7o1qvHGirQ8TNe.jpg",
-   "description": "IMDb 8.1 · Metacritic 80\nLinked to Boris, Jury Duty, Nathan For You, which you rated highly.\nLoving parodies of some of the world's best-known documentaries. Each episode is shot in a different style of documentary filmmaking, and honors some of the most important stories that didn't actually happen.",
-   "releaseInfo": "2015",
+   "name": "Ramy",
+   "poster": "https://image.tmdb.org/t/p/w342/1BWoA3zIfTameIGFZNFZYSyFB5e.jpg",
+   "description": "IMDb 8.0 · Metacritic 84\nLinked to Master of None, Shameless, Somebody Somewhere, which you rated highly.\nRamy, the son of Egyptian immigrants, is on a spiritually conflicting journey in his New Jersey neighborhood, pulled between his Muslim community that thinks life is a constant test, his millennial friends who think life",
+   "releaseInfo": "2019",
    "genres": [
-    "Comedy"
-   ],
-   "imdbRating": "8.1",
-   "runtime": "10h24min"
-  },
-  {
-   "id": "tt3428912",
-   "type": "series",
-   "name": "Happy Valley",
-   "poster": "https://image.tmdb.org/t/p/w342/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
-   "description": "IMDb 8.5 · Metacritic 87\nLinked to Mare of Easttown, which you rated highly.\nHappy Valley is a dark, funny, multi-layered thriller revolving around the personal and professional life of Catherine, a dedicated, experienced, hard-working copper. She is also a bereaved mother who looks after her orp",
-   "releaseInfo": "2014",
-   "genres": [
-    "Crime",
+    "Comedy",
     "Drama",
-    "Mystery"
+    "Romance"
    ],
-   "imdbRating": "8.5",
-   "runtime": "17h02min"
+   "imdbRating": "8.0",
+   "runtime": "14h47min"
   },
   {
    "id": "tt5425186",
@@ -349,19 +255,33 @@
    "runtime": "5h37min"
   },
   {
-   "id": "tt0098936",
+   "id": "tt23649128",
    "type": "series",
-   "name": "Twin Peaks",
-   "poster": "https://image.tmdb.org/t/p/w342/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
-   "description": "IMDb 8.7 · Metacritic 83\nLinked to Severance, which you rated highly.\nThe body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ulti",
-   "releaseInfo": "1990",
+   "name": "The Studio",
+   "poster": "https://image.tmdb.org/t/p/w342/2c6ofLTa5CRfeQjVA1bWiYBdxQN.jpg",
+   "description": "IMDb 8.0 · Metacritic 80\nDesperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and releva",
+   "releaseInfo": "2025",
    "genres": [
-    "Drama",
-    "Mystery",
-    "Crime"
+    "Comedy",
+    "Drama"
    ],
-   "imdbRating": "8.7",
-   "runtime": "42h54min"
+   "imdbRating": "8.0",
+   "runtime": "10h20min"
+  },
+  {
+   "id": "tt0395404",
+   "type": "series",
+   "name": "Nighty Night",
+   "poster": "https://image.tmdb.org/t/p/w342/bER1xXd5099k77CJNuGFhvmCNRl.jpg",
+   "description": "IMDb 8.1\nJulia Davis's pitch-black cringe comedy; for fans of Peep Show and Curb.\nJill Tyrell is a narcissistic sociopath who manages a beauty parlour alongside her moronic, asthmatic assistant Linda. When Jill learns that her husband has cancer, she uses this fact to manipulate ne",
+   "releaseInfo": "2004",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "imdbRating": "8.1",
+   "runtime": "5h54min"
   },
   {
    "id": "tt7671070",
@@ -378,57 +298,47 @@
    "runtime": "30h30min"
   },
   {
-   "id": "tt8594510",
+   "id": "tt0118273",
    "type": "series",
-   "name": "Back to Life",
-   "poster": "https://image.tmdb.org/t/p/w342/opMb4UHDVKCVSknT5DIPUaSRaSP.jpg",
-   "description": "IMDb 7.6 · Metacritic 88\nLinked to Fleabag, which you rated highly.\nWhen Miri Matteson returns home after eighteen years, can she integrate back into her old life? With a terrible event from her past hanging over her, it won’t be easy.",
-   "releaseInfo": "2019",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "7.6",
-   "runtime": "5h17min"
-  },
-  {
-   "id": "tt7186126",
-   "type": "series",
-   "name": "The Virtues",
-   "poster": "https://image.tmdb.org/t/p/w342/xj6eGPbkGGoGW8vSTZdSF2svBZt.jpg",
-   "description": "IMDb 8.1\nLinked to I Know This Much Is True, which you rated highly.\nJoseph falls into despair when his nine-year-old son Shea leaves for Australia with his ex Debbie. Suffering the hangover from hell, he walks away from his present life and boards a boat bound for Ireland to confront mem",
-   "releaseInfo": "2019",
-   "genres": [
-    "Drama"
-   ],
-   "imdbRating": "8.1",
-   "runtime": "3h30min"
-  },
-  {
-   "id": "tt6586318",
-   "type": "series",
-   "name": "Patrick Melrose",
-   "poster": "https://image.tmdb.org/t/p/w342/t6ubZ1Bpu0elTzA8tT2mxkrfpxA.jpg",
-   "description": "IMDb 8.0 · Metacritic 80\nLinked to I Know This Much Is True, Olive Kitteridge, which you rated highly.\nA critical and often humorous look at the upper class, tracking the protagonist's harrowing odyssey from a deeply traumatic childhood through adult substance abuse and, ultimately, toward recovery.",
-   "releaseInfo": "2018",
-   "genres": [
-    "Drama"
-   ],
-   "imdbRating": "8.0",
-   "runtime": "4h53min"
-  },
-  {
-   "id": "tt8679236",
-   "type": "series",
-   "name": "Who Is America?",
-   "poster": "https://image.tmdb.org/t/p/w342/c9mfeInTpaaft7FzbeAdTj1eCAt.jpg",
-   "description": "IMDb 8.2 · Metacritic 59\nLinked to Veep, which you rated highly.\nA satirical half-hour series from comedian Sacha Baron Cohen exploring the diverse individuals, from the infamous to the unknown across the political and cultural spectrum, who populate our unique nation.",
-   "releaseInfo": "2018",
+   "name": "Brass Eye",
+   "poster": "https://image.tmdb.org/t/p/w342/nCWMA285aPbdQ8x9ZcqSolOzUoo.jpg",
+   "description": "IMDb 8.6\nLinked to It's Always Sunny In Philadelphia, which you rated highly.\nInvestigative reporter Chris Morris puts modern Britain under the spotlight, and smacks the issues of the day till they bleed. He tackles weighty issues including animals, drugs, sex and skewered celebrities and politici",
+   "releaseInfo": "1997",
    "genres": [
     "Comedy"
    ],
-   "imdbRating": "8.2",
-   "runtime": "3h30min"
+   "imdbRating": "8.6",
+   "runtime": "2h18min"
+  },
+  {
+   "id": "tt2407574",
+   "type": "series",
+   "name": "My Mad Fat Diary",
+   "poster": "https://image.tmdb.org/t/p/w342/nxAaKVzxnGeXSrMjHMtzo523DaC.jpg",
+   "description": "IMDb 8.4\nLinked to Freaks and Geeks, The End of the F***ing World, which you rated highly.\nSet in 1996 in Lincolnshire, the show tells the tragic and humorous story of a very troubled young girl Rae, who has just left a psychiatric hospital, where she has spent four months after attempting suicide, begins to r",
+   "releaseInfo": "2013",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "imdbRating": "8.4",
+   "runtime": "12h08min"
+  },
+  {
+   "id": "tt0476922",
+   "type": "series",
+   "name": "Moral Orel",
+   "poster": "https://image.tmdb.org/t/p/w342/1OSdgNEIYzCDYDmvJcGGBXgsAnR.jpg",
+   "description": "IMDb 8.1\nLinked to Bojack Horseman, which you rated highly.\nOrel is an 11-year-old boy who loves church. His unbridled enthusiasm for piousness and his misinterpretation of religious morals often lead to disastrous results, including self-mutilation and crack addiction. No matter",
+   "releaseInfo": "2005",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.1",
+   "runtime": "8h25min"
   },
   {
    "id": "tt2401256",
@@ -446,47 +356,17 @@
    "runtime": "8h50min"
   },
   {
-   "id": "tt14404618",
+   "id": "tt7186126",
    "type": "series",
-   "name": "The Sympathizer",
-   "poster": "https://image.tmdb.org/t/p/w342/zAxObqiOEooIuQtH338b8zOaFEu.jpg",
-   "description": "IMDb 6.8 · Metacritic 80\nNear the end of the Vietnam War, a spy who was embedded in the South Vietnam army flees to the United States and takes up residence in a refugee community, where he continues to gather intelligence and report back to the",
-   "releaseInfo": "2024",
+   "name": "The Virtues",
+   "poster": "https://image.tmdb.org/t/p/w342/xj6eGPbkGGoGW8vSTZdSF2svBZt.jpg",
+   "description": "IMDb 8.1\nLinked to I Know This Much Is True, which you rated highly.\nJoseph falls into despair when his nine-year-old son Shea leaves for Australia with his ex Debbie. Suffering the hangover from hell, he walks away from his present life and boards a boat bound for Ireland to confront mem",
+   "releaseInfo": "2019",
    "genres": [
-    "Drama",
-    "War",
-    "Comedy"
+    "Drama"
    ],
-   "imdbRating": "6.8",
-   "runtime": "6h48min"
-  },
-  {
-   "id": "tt4189492",
-   "type": "series",
-   "name": "Man Seeking Woman",
-   "poster": "https://image.tmdb.org/t/p/w342/wXsJOBQm8zuYe89iItzIOeA0YTX.jpg",
-   "description": "IMDb 7.8 · Metacritic 71\nLinked to Broad City, How To With John Wilson, Master of None, which you rated highly.\nJosh Greenberg is a naive romantic on a desperate quest for love. When his longtime girlfriend dumps him, Josh enters the dating scene, a nightmarish hellscape of untold horror. Despite the agony, Josh continues his sear",
-   "releaseInfo": "2015",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "imdbRating": "7.8",
-   "runtime": "10h20min"
-  },
-  {
-   "id": "tt0187664",
-   "type": "series",
-   "name": "Spaced",
-   "poster": "https://image.tmdb.org/t/p/w342/igZWEYUohDxlLodq8RkeJa7jBna.jpg",
-   "description": "IMDb 8.5\nLinked to Peep Show, The IT Crowd, which you rated highly.\nSpaced: the anti-Friends, in that it examines the lives of common 20 somethings, but in a way that is more down to earth and realistic. Here we have Daisy and Tim; two 'young' adults with big dreams just trying to get by",
-   "releaseInfo": "1999",
-   "genres": [
-    "Comedy"
-   ],
-   "imdbRating": "8.5",
-   "runtime": "5h56min"
+   "imdbRating": "8.1",
+   "runtime": "3h30min"
   },
   {
    "id": "tt13683866",
@@ -501,6 +381,135 @@
    ],
    "imdbRating": "8.4",
    "runtime": "7h20min"
+  },
+  {
+   "id": "tt0129690",
+   "type": "series",
+   "name": "I'm Alan Partridge",
+   "poster": "https://image.tmdb.org/t/p/w342/koh80SEzUnqVt9p7rkyNN4eB7pz.jpg",
+   "description": "IMDb 8.6\nLinked to Peep Show, which you rated highly.\nThe fortunes of a former chat show host who is reduced to a lowly slot on Radio Norwich. Alan Partridge is divorced, living in a travel tavern, and desperate for a return to television.",
+   "releaseInfo": "1997",
+   "genres": [
+    "Comedy"
+   ],
+   "imdbRating": "8.6",
+   "runtime": "5h38min"
+  },
+  {
+   "id": "tt9815454",
+   "type": "series",
+   "name": "Unorthodox",
+   "poster": "https://image.tmdb.org/t/p/w342/5VxoSKUlNFOuqBaw8kAHwEAtuHE.jpg",
+   "description": "IMDb 8.0 · Metacritic 85\nLinked to Chernobyl, which you rated highly.\nA Hasidic Jewish woman in Brooklyn flees to Berlin from an arranged marriage and is taken in by a group of musicians — until her past comes calling.",
+   "releaseInfo": "2020",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "8.0",
+   "runtime": "3h33min"
+  },
+  {
+   "id": "tt0098936",
+   "type": "series",
+   "name": "Twin Peaks",
+   "poster": "https://image.tmdb.org/t/p/w342/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+   "description": "IMDb 8.7 · Metacritic 83\nLinked to Severance, which you rated highly.\nThe body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ulti",
+   "releaseInfo": "1990",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Crime"
+   ],
+   "imdbRating": "8.7",
+   "runtime": "42h54min"
+  },
+  {
+   "id": "tt3428912",
+   "type": "series",
+   "name": "Happy Valley",
+   "poster": "https://image.tmdb.org/t/p/w342/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
+   "description": "IMDb 8.5 · Metacritic 87\nLinked to Mare of Easttown, which you rated highly.\nHappy Valley is a dark, funny, multi-layered thriller revolving around the personal and professional life of Catherine, a dedicated, experienced, hard-working copper. She is also a bereaved mother who looks after her orp",
+   "releaseInfo": "2014",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "imdbRating": "8.5",
+   "runtime": "17h02min"
+  },
+  {
+   "id": "tt4277922",
+   "type": "series",
+   "name": "Call My Agent!",
+   "poster": "https://image.tmdb.org/t/p/w342/3whFzxzeKuTIgPzm2c0pm5xAhEL.jpg",
+   "description": "IMDb 8.3 · Metacritic 84\nLinked to Boris, which you rated highly.\nAt a top Paris talent firm, agents scramble to keep their star clients happy—and their business afloat—after an unexpected crisis.",
+   "releaseInfo": "2015",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.3",
+   "runtime": "22h25min"
+  },
+  {
+   "id": "tt0423661",
+   "type": "series",
+   "name": "Green Wing",
+   "poster": "https://image.tmdb.org/t/p/w342/eMGFMe8m3y58R4N45oLySzdyTpv.jpg",
+   "description": "IMDb 8.3\nLinked to The IT Crowd, which you rated highly.\nFollow new surgical registrar Dr Caroline Todd through her first day at work and beyond, starting out as she means to go on - dishevelled and under-deodorised! Along the way she meets an assortment of bizarre and demente",
+   "releaseInfo": "2004",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.3",
+   "runtime": "16h05min"
+  },
+  {
+   "id": "tt2149175",
+   "type": "series",
+   "name": "The Americans",
+   "poster": "https://image.tmdb.org/t/p/w342/w1UBlxEXhbKe8sp0fxFZh7MqTce.jpg",
+   "description": "IMDb 8.4 · Metacritic 89\nLinked to Halt and Catch Fire, which you rated highly.\nSet during the Cold War period in the 1980s, The Americans is the story of Elizabeth and Philip Jennings, two Soviet KGB officers posing as an American married couple in the suburbs of Washington D.C. and their neighbor,",
+   "releaseInfo": "2013",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "imdbRating": "8.4",
+   "runtime": "60h35min"
+  },
+  {
+   "id": "tt15614372",
+   "type": "series",
+   "name": "Tear Along the Dotted Line",
+   "poster": "https://image.tmdb.org/t/p/w342/jD8abZSQ9zMOsqr1M7zButnzCuz.jpg",
+   "description": "IMDb 8.5\nLinked to Bojack Horseman, which you rated highly.\nA cartoonist in Rome with his armadillo-for-a-conscience reflects on his path in life and a would-be love as he and his friends travel outside the city.",
+   "releaseInfo": "2021",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.5",
+   "runtime": "1h55min"
+  },
+  {
+   "id": "tt31121364",
+   "type": "series",
+   "name": "Death by Lightning",
+   "poster": "https://image.tmdb.org/t/p/w342/d9w6mjuFkVTaMyuIc9Y3deNDHvw.jpg",
+   "description": "IMDb 7.6 · Metacritic 80\nThe story of James Garfield, who rose from obscurity to become America's 20th President — and Charles Guiteau, the man who assassinated him.",
+   "releaseInfo": "2025",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Biography"
+   ],
+   "imdbRating": "7.6",
+   "runtime": "3h36min"
   }
  ]
 }

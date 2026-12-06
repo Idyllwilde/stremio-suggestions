@@ -1,19 +1,18 @@
 {
  "metas": [
   {
-   "id": "tt35511966",
+   "id": "tt44766123",
    "type": "movie",
-   "name": "LA BOLA NEGRA",
-   "poster": "https://image.tmdb.org/t/p/w342/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
-   "description": "Online from 2 Dec 2026 · Letterboxd 4.5 · Metacritic 77\nYou gave this a thumbs up in an earlier digest.\nThe intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "name": "NAZA",
+   "poster": "https://image.tmdb.org/t/p/w342/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+   "description": "Online from 7 Dec 2026 · Letterboxd 4.5 · Metacritic 93\nLinked to For Sama, which you rated highly.\nFilmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
    "releaseInfo": "2026",
    "genres": [
-    "Drama",
-    "War",
-    "History"
+    "Documentary",
+    "War"
    ],
-   "imdbRating": "8.2",
-   "runtime": "2h39min"
+   "imdbRating": "8.3",
+   "runtime": "1h17min"
   },
   {
    "id": "tt2056785",
@@ -29,6 +28,20 @@
    ],
    "imdbRating": "8.6",
    "runtime": "2h12min"
+  },
+  {
+   "id": "tt31450459",
+   "type": "movie",
+   "name": "Digger",
+   "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+   "description": "Online from 29 Dec 2026 · Letterboxd 3.9 · Metacritic 46\nYou gave this a thumbs up in an earlier digest.\nThe most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "7.5",
+   "runtime": "2h09min"
   },
   {
    "id": "tt36639956",
@@ -50,40 +63,12 @@
    "type": "movie",
    "name": "Talking to Men Who Have Sex",
    "poster": "https://image.tmdb.org/t/p/w342/x8jaeNa9ofD5i89gqfqBHUOotBj.jpg",
-   "description": "In cinemas since 23 Sep 2026, no online date yet · Letterboxd 3.8\nIn the privacy of their bedrooms, a filmmaker listens as men of her generation talk to her about sex. As they open up, she seeks to understand how violence can creep into our sexual lives, often without us even realizing",
+   "description": "In cinemas since 23 Sep 2026, no online date yet · Letterboxd 3.7\nIn the privacy of their bedrooms, a filmmaker listens as men of her generation talk to her about sex. As they open up, she seeks to understand how violence can creep into our sexual lives, often without us even realizing",
    "releaseInfo": "2026",
    "genres": [
     "Documentary"
    ],
    "imdbRating": "6.1"
-  },
-  {
-   "id": "tt31450459",
-   "type": "movie",
-   "name": "Digger",
-   "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-   "description": "In cinemas since 22 Sep 2026, no online date yet · Letterboxd 3.9 · Metacritic 46\nYou gave this a thumbs up in an earlier digest.\nThe most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "7.5",
-   "runtime": "2h09min"
-  },
-  {
-   "id": "tt44766123",
-   "type": "movie",
-   "name": "NAZA",
-   "poster": "https://image.tmdb.org/t/p/w342/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-   "description": "In cinemas since 10 Sep 2026, no online date yet · Letterboxd 4.5 · Metacritic 93\nLinked to For Sama, which you rated highly.\nFilmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentary",
-    "War"
-   ],
-   "imdbRating": "8.4",
-   "runtime": "1h17min"
   },
   {
    "id": "tt39094466",
@@ -99,18 +84,18 @@
    "runtime": "1h40min"
   },
   {
-   "id": "tt37801860",
+   "id": "tt37363222",
    "type": "movie",
-   "name": "Imperium",
-   "poster": "https://image.tmdb.org/t/p/w342/txm24fir8YmUFBlWTd7jdK9FSfp.jpg",
-   "description": "In cinemas since 5 Sep 2026, no online date yet · Letterboxd 3.6\nYou gave this a thumbs up in an earlier digest.\nA visual journey through the vastness of the Soviet Union, composed exclusively of archival footage shot between 1970 and 1973 by a group of Italian filmmakers. From the nomadic encampments of Central Asia to Red Square,",
+   "name": "Elsinore",
+   "poster": "https://image.tmdb.org/t/p/w342/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+   "description": "In cinemas since 4 Sep 2026, no online date yet · Letterboxd 3.9 · Metacritic 75\nSimon Stone's drama about actor Ian Charleson playing Hamlet while dying of AIDS; close to BPM and Weekend, both 4.5.\nThe deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and gr",
    "releaseInfo": "2026",
    "genres": [
-    "Documentary",
-    "History"
+    "Drama",
+    "Biography"
    ],
-   "imdbRating": "7.2",
-   "runtime": "2h56min"
+   "imdbRating": "7.8",
+   "runtime": "1h51min"
   },
   {
    "id": "tt36985382",
@@ -131,7 +116,7 @@
    "id": "tt39328391",
    "type": "movie",
    "name": "Coward",
-   "poster": "https://image.tmdb.org/t/p/w342/dEi27lMyBkUQSUO366DMg0lN8JS.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
    "description": "In cinemas since 21 May 2026, no online date yet · Letterboxd 4 · Metacritic 66\nSurrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
    "releaseInfo": "2026",
    "genres": [
@@ -147,7 +132,7 @@
    "type": "movie",
    "name": "Minotaur",
    "poster": "https://image.tmdb.org/t/p/w342/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
-   "description": "In cinemas since 20 May 2026, no online date yet · Letterboxd 3.7 · Metacritic 91\nWhen Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life ac",
+   "description": "In cinemas since 20 May 2026, no online date yet · Letterboxd 3.7 · Metacritic 90\nWhen Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life ac",
    "releaseInfo": "2026",
    "genres": [
     "Drama",
@@ -175,21 +160,35 @@
    "id": "tt41592057",
    "type": "movie",
    "name": "Everytime",
-   "poster": "https://image.tmdb.org/t/p/w342/lbZ7ltgw8xiKfCEXme8GO5HcV9z.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/spWNl1dY8LqvtN9BkukjyM1nHyv.jpg",
    "description": "In cinemas since 18 May 2026, no online date yet · Letterboxd 3.8 · Metacritic 92\nA tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past an",
    "releaseInfo": "2026",
    "genres": [
     "Drama"
    ],
    "imdbRating": "7.2",
-   "runtime": "1h59min"
+   "runtime": "2h01min"
+  },
+  {
+   "id": "tt35495082",
+   "type": "movie",
+   "name": "Flesh & Fuel",
+   "poster": "https://image.tmdb.org/t/p/w342/xEiyyOCR0RoKgP1wIqPEcQoRPTc.jpg",
+   "description": "In cinemas since 16 May 2026, no online date yet · Letterboxd 3.8 · Metacritic 75\nA Cannes queer drama about a French truck driver and a Polish stranger, in the vein of Weekend (4.5) and Pillion (4).\nÉtienne is a truck driver. Addicted to the road, he reduces his emotional life to anonymous and fleeting encounters in parking lots. When he meets Bartosz, a Polish truck driver, his solitary routine ",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "imdbRating": "7.5",
+   "runtime": "1h31min"
   },
   {
    "id": "tt22183852",
    "type": "movie",
    "name": "Tangles",
    "poster": "https://image.tmdb.org/t/p/w342/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
-   "description": "In cinemas since 14 May 2026, no online date yet · Letterboxd 4.2 · Metacritic 74\nA young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter the",
+   "description": "In cinemas since 14 May 2026, no online date yet · Letterboxd 4.2 · Metacritic 76\nA young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter the",
    "releaseInfo": "2026",
    "genres": [
     "Animation",
@@ -238,7 +237,7 @@
     "Drama",
     "Family"
    ],
-   "imdbRating": "7.5",
+   "imdbRating": "7.6",
    "runtime": "1h33min"
   },
   {

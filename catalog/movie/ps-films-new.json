@@ -1,6 +1,34 @@
 {
  "metas": [
   {
+   "id": "tt39151344",
+   "type": "movie",
+   "name": "If I Go Will They Miss Me",
+   "poster": "https://image.tmdb.org/t/p/w342/v8Bcs5kC5EtKmFMomBv5BAB5SRi.jpg",
+   "description": "Online since 3 Dec 2026 · Letterboxd 3.9 · Metacritic 86\nLinked to Aftersun, Club Kid, which you rated highly.\nIn Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyda",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "7.1",
+   "runtime": "1h29min"
+  },
+  {
+   "id": "tt35511966",
+   "type": "movie",
+   "name": "LA BOLA NEGRA",
+   "poster": "https://image.tmdb.org/t/p/w342/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+   "description": "Online since 2 Dec 2026 · Letterboxd 4.5 · Metacritic 78\nYou gave this a thumbs up in an earlier digest.\nThe intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "War",
+    "History"
+   ],
+   "imdbRating": "8.1",
+   "runtime": "2h39min"
+  },
+  {
    "id": "tt35410859",
    "type": "movie",
    "name": "Fjord",
@@ -11,8 +39,23 @@
     "Drama",
     "Thriller"
    ],
-   "imdbRating": "7.6",
+   "imdbRating": "7.5",
    "runtime": "2h27min"
+  },
+  {
+   "id": "tt32321285",
+   "type": "movie",
+   "name": "Josephine",
+   "poster": "https://image.tmdb.org/t/p/w342/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+   "description": "Letterboxd 4 · Metacritic 84\nLinked to Requiem for a Dream, Room, which you rated highly.\nAfter eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a wa",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "imdbRating": "8.0",
+   "runtime": "2h00min"
   },
   {
    "id": "tt33764258",
@@ -88,6 +131,21 @@
    "runtime": "1h50min"
   },
   {
+   "id": "tt35856037",
+   "type": "movie",
+   "name": "Your Mother Your Mother Your Mother",
+   "poster": "https://image.tmdb.org/t/p/w342/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+   "description": "Online since 3 Nov 2026 · Letterboxd 3.8 · Metacritic 82\nBassam Tariq's darkly comic hitman-father odyssey through Houston; a festival title with the deadpan edge you liked in Tony and Primetime, both thumbs up.\nLatif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the force",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Action"
+   ],
+   "imdbRating": "6.6",
+   "runtime": "1h52min"
+  },
+  {
    "id": "tt33451014",
    "type": "movie",
    "name": "The Beloved",
@@ -129,17 +187,17 @@
    "runtime": "1h39min"
   },
   {
-   "id": "tt39151344",
+   "id": "tt37660544",
    "type": "movie",
-   "name": "If I Go Will They Miss Me",
-   "poster": "https://image.tmdb.org/t/p/w342/v8Bcs5kC5EtKmFMomBv5BAB5SRi.jpg",
-   "description": "Letterboxd 4 · Metacritic 86\nLinked to Aftersun, Club Kid, which you rated highly.\nIn Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyda",
+   "name": "Remake",
+   "poster": "https://image.tmdb.org/t/p/w342/zcN0Sv43IKkp5jrr0kNgqSkkpOk.jpg",
+   "description": "Online since 7 Sep 2026 · Letterboxd 4 · Metacritic 94\nRoss McElwee turns his home-movie archive on his own grief, a personal doc in the line of Dear Zachary and Grey Gardens, which you rated 5 and 4.5.\nThe death of his son causes McElwee, an autobiographical filmmaker, to look back on his life’s work. He eventually turns to his archive of home movies. To what extent did his camera affect their relat",
    "releaseInfo": "2026",
    "genres": [
-    "Drama"
+    "Documentary"
    ],
-   "imdbRating": "7.2",
-   "runtime": "1h29min"
+   "imdbRating": "7.6",
+   "runtime": "1h56min"
   },
   {
    "id": "tt37675860",
@@ -259,21 +317,6 @@
    "runtime": "1h53min"
   },
   {
-   "id": "tt34379307",
-   "type": "movie",
-   "name": "Is God Is",
-   "poster": "https://image.tmdb.org/t/p/w342/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
-   "description": "Online since 2 Jun 2026 · Letterboxd 3.6 · Metacritic 83\nTwo sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Mystery"
-   ],
-   "imdbRating": "6.5",
-   "runtime": "1h40min"
-  },
-  {
    "id": "tt34762801",
    "type": "movie",
    "name": "Love Letters",
@@ -288,21 +331,6 @@
    "runtime": "1h37min"
   },
   {
-   "id": "tt37161608",
-   "type": "movie",
-   "name": "The Serpent's Skin",
-   "poster": "https://image.tmdb.org/t/p/w342/ui9LRsRX3YZiG210wagR6pI7IBS.jpg",
-   "description": "Letterboxd 3 · Metacritic 85\nTwo young women form a romantic bond after discovering they have supernatural powers. Their insecurities unknowingly release a demon, which possesses one of their exes and begins feeding on their frie",
-   "releaseInfo": "2026",
-   "genres": [
-    "Horror",
-    "Romance",
-    "Fantasy"
-   ],
-   "imdbRating": "4.9",
-   "runtime": "1h22min"
-  },
-  {
    "id": "tt35695538",
    "type": "movie",
    "name": "My Father's Shadow",
@@ -314,19 +342,6 @@
    ],
    "imdbRating": "7.3",
    "runtime": "1h33min"
-  },
-  {
-   "id": "tt36874833",
-   "type": "movie",
-   "name": "Pompei: Below the Clouds",
-   "poster": "https://image.tmdb.org/t/p/w342/xbmmOezxwLIOdjq7adujO6RyjTs.jpg",
-   "description": "Letterboxd 3.5\nGianfranco Rosi's observational documentary about Naples and Pompeii.\nNaples faces dual volcanic threats from Vesuvius and Campi Flegrei. Amid increasing tremors, archaeologists work as residents live anxiously, haunted by Pompeii's fate while emergency services strain.",
-   "releaseInfo": "2025",
-   "genres": [
-    "Documentary"
-   ],
-   "imdbRating": "6.9",
-   "runtime": "1h54min"
   },
   {
    "id": "tt35522483",
@@ -371,21 +386,6 @@
    ],
    "imdbRating": "7.2",
    "runtime": "1h29min"
-  },
-  {
-   "id": "tt28083456",
-   "type": "movie",
-   "name": "Is This Thing On?",
-   "poster": "https://image.tmdb.org/t/p/w342/YD6QzcokTMe3EViM0hLbNCxf4y.jpg",
-   "description": "Letterboxd 3.4 · Metacritic 72\nAs their marriage quietly unravels, Alex faces middle age and an impending divorce, seeking new purpose in the New York comedy scene while Tess confronts the sacrifices she made for their family—forci",
-   "releaseInfo": "2025",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "imdbRating": "6.7",
-   "runtime": "2h01min"
   }
  ]
 }
