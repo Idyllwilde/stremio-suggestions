@@ -1,6 +1,19 @@
 {
  "metas": [
   {
+   "id": "tt1698441",
+   "type": "series",
+   "name": "The Trip",
+   "poster": "https://image.tmdb.org/t/p/w342/tjyH4hjgYAKT5TDEAtgSj7uQ2X0.jpg",
+   "description": "IMDb 8.0\nSteve Coogan and Rob Brydon's improvised restaurant road trip, back with a new series; deadpan, awkward comedy like Curb (5) and Peep Show (4.5).\nSteve agrees to review six restaurants and takes Rob with him.",
+   "releaseInfo": "2010",
+   "genres": [
+    "Comedy"
+   ],
+   "imdbRating": "8.0",
+   "runtime": "15h00min"
+  },
+  {
    "id": "tt36153709",
    "type": "series",
    "name": "The Fall and Rise of Reggie Dinkins",
@@ -46,13 +59,13 @@
    "id": "tt8594544",
    "type": "series",
    "name": "Ellie & Natasia",
-   "poster": "https://image.tmdb.org/t/p/w342/weoiU5nwWc8T5s1BJ99Ufnp6lBr.jpg",
-   "description": "IMDb 6.9\nYou gave this a thumbs up in an earlier digest.\nSurreal sketch show from triple threats Ellie White and Natasia Demetriou. Expect bizarre characters, excellent guest stars and a song about snakes.",
+   "poster": "https://image.tmdb.org/t/p/w342/dnGILEbwS7YHLSXoeZUUwoUTGxY.jpg",
+   "description": "IMDb 7.0\nYou gave this a thumbs up in an earlier digest.\nSurreal sketch show from triple threats Ellie White and Natasia Demetriou. Expect bizarre characters, excellent guest stars and a song about snakes.",
    "releaseInfo": "2022",
    "genres": [
     "Comedy"
    ],
-   "imdbRating": "6.9",
+   "imdbRating": "7.0",
    "runtime": "2h56min"
   },
   {
@@ -68,7 +81,7 @@
     "Mystery"
    ],
    "imdbRating": "6.7",
-   "runtime": "3h44min"
+   "runtime": "3h54min"
   },
   {
    "id": "tt31289994",
@@ -239,10 +252,25 @@
    "runtime": "3h52min"
   },
   {
+   "id": "tt35946742",
+   "type": "series",
+   "name": "Maximum Pleasure Guaranteed",
+   "poster": "https://image.tmdb.org/t/p/w342/oeD9rnfk7AohNiJTRoCx4SOKhXj.jpg",
+   "description": "IMDb 7.4 · Metacritic 72\nTatiana Maslany in a dark comedy about a divorced mum dragged into blackmail and murder; tone close to Search Party and Barry.\nA newly divorced mom falls down a dangerous rabbit hole of blackmail, murder, and youth soccer.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Crime"
+   ],
+   "imdbRating": "7.4",
+   "runtime": "5h45min"
+  },
+  {
    "id": "tt33265765",
    "type": "series",
    "name": "Legends",
-   "poster": "https://image.tmdb.org/t/p/w342/eYYTgBtsvvA3fC1feyvoqv0G9Gl.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/cJxlnz1vNKJd74ZivoCDTnXEaPf.jpg",
    "description": "IMDb 7.8 · Metacritic 76\nSteve Coogan in a Neil Forsyth drama about civil servants sent undercover in 90s drug gangs; Coogan is in I'm Alan Partridge, one of your favourites.\nAs drugs flood the streets of '90s Britain, a team of civil servants is thrust undercover to topple the gangs behind it.",
    "releaseInfo": "2026",
    "genres": [
@@ -354,36 +382,6 @@
    ],
    "imdbRating": "8.4",
    "runtime": "2h35min"
-  },
-  {
-   "id": "tt31709373",
-   "type": "series",
-   "name": "How to Get to Heaven from Belfast",
-   "poster": "https://image.tmdb.org/t/p/w342/6lFI03QZgXwGZLKtzUw4L8ZnyBv.jpg",
-   "description": "IMDb 7.3 · Metacritic 79\nLisa McGee's dark comic mystery about three friends and a suspicious death; from the Derry Girls creator, with the sharp tragicomedy of Fleabag.\nThree lifelong pals embark on a chaotic quest to solve the mystery of their old friend's suspicious death and keep their own dark secret under wraps.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery"
-   ],
-   "imdbRating": "7.3",
-   "runtime": "6h38min"
-  },
-  {
-   "id": "tt38504111",
-   "type": "series",
-   "name": "Small Prophets",
-   "poster": "https://image.tmdb.org/t/p/w342/39pC4gr8GTD7dDcuoGLbbyZSyTk.jpg",
-   "description": "IMDb 8.1 · Metacritic 87\nMackenzie Crook's gentle, odd comedy about a lonely man and something magical in his shed; from the Detectorists creator and close to Joe Pera Talks With You.\nThe magical and mundane unfold in a suburban shed as a lonely man stumbles on the supernatural.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery"
-   ],
-   "imdbRating": "8.1",
-   "runtime": "2h58min"
   }
  ]
 }

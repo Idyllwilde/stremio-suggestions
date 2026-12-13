@@ -1,47 +1,34 @@
 {
  "metas": [
   {
-   "id": "tt44766123",
+   "id": "tt34385689",
    "type": "movie",
-   "name": "NAZA",
-   "poster": "https://image.tmdb.org/t/p/w342/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-   "description": "Online from 7 Dec 2026 · Letterboxd 4.5 · Metacritic 93\nLinked to For Sama, which you rated highly.\nFilmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "name": "Paper Tiger",
+   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+   "description": "Online from 15 Dec 2026 · Letterboxd 3.4 · Metacritic 81\nTwo brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering conseq",
    "releaseInfo": "2026",
    "genres": [
-    "Documentary",
-    "War"
+    "Crime",
+    "Drama",
+    "Thriller"
    ],
-   "imdbRating": "8.3",
-   "runtime": "1h17min"
+   "imdbRating": "7.0",
+   "runtime": "1h55min"
   },
   {
-   "id": "tt2056785",
+   "id": "tt41593304",
    "type": "movie",
-   "name": "Wildwood",
-   "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-   "description": "Online from 8 Dec 2026 · Letterboxd 4.4 · Metacritic 87\nPrue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a mu",
+   "name": "A Man of His Time",
+   "poster": "https://image.tmdb.org/t/p/w342/4JvPjkH0OXm6K1IFcjl2kk8gerC.jpg",
+   "description": "Online from 12 Feb 2027 · Letterboxd 3.5 · Metacritic 69\nEmmanuel Marre's Cannes competition drama about a broke man in 1940 Vichy, a period portrait in the spirit of Cold War (4.5) and Ida (5).\nSeptember 1940. Henri Marre arrives alone in Vichy as the authoritarian regime settles in. Broke, estranged from his family, and carrying copies of his self-published manifesto Notre Salut (Our Salvat",
    "releaseInfo": "2026",
    "genres": [
-    "Animation",
-    "Fantasy",
-    "Adventure"
+    "History",
+    "Drama",
+    "Biography"
    ],
-   "imdbRating": "8.6",
-   "runtime": "2h12min"
-  },
-  {
-   "id": "tt31450459",
-   "type": "movie",
-   "name": "Digger",
-   "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-   "description": "Online from 29 Dec 2026 · Letterboxd 3.9 · Metacritic 46\nYou gave this a thumbs up in an earlier digest.\nThe most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "7.5",
-   "runtime": "2h09min"
+   "imdbRating": "7.0",
+   "runtime": "2h35min"
   },
   {
    "id": "tt36639956",
@@ -55,8 +42,22 @@
     "Drama",
     "Family"
    ],
-   "imdbRating": "8.0",
+   "imdbRating": "7.9",
    "runtime": "1h30min"
+  },
+  {
+   "id": "tt38785098",
+   "type": "movie",
+   "name": "The Diary of a Chambermaid",
+   "poster": "https://image.tmdb.org/t/p/w342/7VJ42GVcvpjVlJISsGJQKJJtfKb.jpg",
+   "description": "Online from 2 Jul 2027 · Letterboxd 3.7 · Metacritic 83\nRadu Jude's satire of a Romanian maid working for a French family, for the class-satire streak behind your scores for The Square and Triangle of Sadness (4.5).\nA young Romanian woman living in France works for a French family and joins a theatre company who are adapting Octave Mirbeau's The Diary of a Chambermaid.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "imdbRating": "7.0",
+   "runtime": "1h34min"
   },
   {
    "id": "tt50368122",
@@ -68,7 +69,7 @@
    "genres": [
     "Documentary"
    ],
-   "imdbRating": "6.1"
+   "imdbRating": "6.6"
   },
   {
    "id": "tt39094466",
@@ -82,6 +83,35 @@
    ],
    "imdbRating": "7.6",
    "runtime": "1h40min"
+  },
+  {
+   "id": "tt34718200",
+   "type": "movie",
+   "name": "The Debut",
+   "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+   "description": "In cinemas since 5 Sep 2026, no online date yet · Letterboxd 4.1 · Metacritic 77\nJesse Eisenberg's follow-up to A Real Pain (4): a shy housewife turns zealous method actor at a community theatre.\nWhen Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integr",
+   "releaseInfo": "2026",
+   "genres": [
+    "Music",
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "7.8",
+   "runtime": "1h45min"
+  },
+  {
+   "id": "tt37801860",
+   "type": "movie",
+   "name": "Imperium",
+   "poster": "https://image.tmdb.org/t/p/w342/txm24fir8YmUFBlWTd7jdK9FSfp.jpg",
+   "description": "In cinemas since 5 Sep 2026, no online date yet · Letterboxd 3.6\nYou gave this a thumbs up in an earlier digest.\nA visual journey through the vastness of the Soviet Union, composed exclusively of archival footage shot between 1970 and 1973 by a group of Italian filmmakers. From the nomadic encampments of Central Asia to Red Square,",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "imdbRating": "7.3",
+   "runtime": "2h56min"
   },
   {
    "id": "tt37363222",
@@ -157,16 +187,29 @@
    "runtime": "1h48min"
   },
   {
+   "id": "tt38991615",
+   "type": "movie",
+   "name": "I See Buildings Fall Like Lightning",
+   "poster": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
+   "description": "In cinemas since 20 May 2026, no online date yet · Letterboxd 3.7 · Metacritic 77\nClio Barnard, whose The Selfish Giant you gave 4, follows a group of Belfast childhood friends now grown up.\nChildhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is sli",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "imdbRating": "7.4",
+   "runtime": "1h49min"
+  },
+  {
    "id": "tt41592057",
    "type": "movie",
    "name": "Everytime",
-   "poster": "https://image.tmdb.org/t/p/w342/spWNl1dY8LqvtN9BkukjyM1nHyv.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/pK9GKlofqqWvBxO42aqJ8X34Pzg.jpg",
    "description": "In cinemas since 18 May 2026, no online date yet · Letterboxd 3.8 · Metacritic 92\nA tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past an",
    "releaseInfo": "2026",
    "genres": [
     "Drama"
    ],
-   "imdbRating": "7.2",
+   "imdbRating": "7.1",
    "runtime": "2h01min"
   },
   {
@@ -211,48 +254,6 @@
    ],
    "imdbRating": "7.3",
    "runtime": "1h41min"
-  },
-  {
-   "id": "tt27541205",
-   "type": "movie",
-   "name": "Queen at Sea",
-   "poster": "https://image.tmdb.org/t/p/w342/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
-   "description": "In cinemas since 17 Feb 2026, no online date yet · Letterboxd 3.8 · Metacritic 86\nAs advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and ",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "7.5",
-   "runtime": "2h01min"
-  },
-  {
-   "id": "tt11826250",
-   "type": "movie",
-   "name": "Gugu's World",
-   "poster": "https://image.tmdb.org/t/p/w342/3BFxMOi3HFsOGHEojiRI4hk1500.jpg",
-   "description": "In cinemas since 14 Feb 2026, no online date yet · Letterboxd 4\nYou gave this a thumbs up in an earlier digest.\nGugu, a boy nearly 12 years old with a passion for soccer, lives with his grandmother, Dilma, a retired teacher who raised him in a free and loving environment, fostering a life of both security and creativity. With his ",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "imdbRating": "7.6",
-   "runtime": "1h33min"
-  },
-  {
-   "id": "tt13652154",
-   "type": "movie",
-   "name": "Mouse",
-   "poster": "https://image.tmdb.org/t/p/w342/iKBFfOCdeu21lxxLxWaSAXxkmJ5.jpg",
-   "description": "In cinemas since 13 Feb 2026, no online date yet · Letterboxd 4 · Metacritic 88\nIn 2002 Arkansas, Callie and Minnie’s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie’s mother.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "7.9",
-   "runtime": "2h00min"
   }
  ]
 }
